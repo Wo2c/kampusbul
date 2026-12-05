@@ -1,0 +1,19 @@
+{
+  "surum": 1,
+  "universiteler": {
+    "dosya": "universiteler.json",
+    "durum": "kontrol_edilecek"
+  },
+  "kampusler": {
+    "dosya": "kampusler.json",
+    "durum": "eksik"
+  },
+  "fakulteler": {
+    "dosya": "fakulteler.json",
+    "durum": "bos"
+  },
+  "bolumler": {
+    "dosya": "bolumler.json",
+    "durum": "bos"
+  }
+}

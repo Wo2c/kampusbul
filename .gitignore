@@ -1,0 +1,41 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+local.properties
+
+# Android build files
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Firebase configuration
+google-services.json
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+**/*service-account*.json
+**/*credentials*.json
+**/*secret*.json
+
+# Local backups and temporary files
+*.bak
+*.pyc
+veri_araclari/*yedek*.json
+veri_araclari/__pycache__/
+
+# Generated data, reports and previews
+/veri_araclari/onizleme/
+/veri_araclari/*onizleme*
+/veri_araclari/*rapor*
+/veri_araclari/*adaylari.json
+/veri_araclari/*durumu.json
+/veri_araclari/*.html

@@ -1,0 +1,344 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- UST BASLIK -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="KampüsEşyabul Logosu"
+                android:scaleType="fitCenter" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Eşya Buldum"
+                    android:textColor="#1F2350"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Bulduğun eşyayı sahibine ulaştıralım."
+                    android:textColor="#6E7191"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- BILGILENDIRME KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="19dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📦  Bulunan Eşya İlanı"
+                android:textColor="#4B2DBA"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Bulduğun eşyanın özelliklerini ve bulunduğu yeri belirt. Böylece kayıp ilanlarıyla karşılaştırabiliriz."
+                android:textColor="#6E7191"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp" />
+
+        </LinearLayout>
+
+        <!-- ILAN BILGILERI KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="📍  İlan Bilgileri"
+                android:textColor="#4B2DBA"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!--
+                Üniversite, Kampüs ve Fakülte
+                seçim alanlarını BulunanEsyaActivity.java
+                bu bölümün içine otomatik ekler.
+            -->
+
+            <!-- ESYA ADI -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="7dp"
+                android:text="Eşya Adı"
+                android:textColor="#1F2350"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etBulunanEsyaAdi"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Örn. Siyah Samsung telefon"
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- KATEGORI SERBEST YAZI -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="7dp"
+                android:text="Kategori"
+                android:textColor="#1F2350"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etBulunanKategori"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Telefon, cüzdan, anahtar..."
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- RENK -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="7dp"
+                android:text="Eşyanın Rengi"
+                android:textColor="#1F2350"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etBulunanRenk"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Örn. Siyah"
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- BULUNDUGU TARIH -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="7dp"
+                android:text="Bulunduğu Tarih"
+                android:textColor="#1F2350"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <com.example.kampusbul.KampusTarihEditText
+                android:id="@+id/etBulunanTarih"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Takvimden tarih seç "
+                android:inputType="date"
+                android:singleLine="true"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- ACIKLAMA -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="7dp"
+                android:text="Eşya Açıklaması"
+                android:textColor="#1F2350"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etBulunanAciklama"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:background="@drawable/bg_input_modern"
+                android:gravity="top|start"
+                android:hint="Eşyanın ayırt edici özelliklerini ve bulunduğu yerle ilgili detayları yaz..."
+                android:inputType="textMultiLine|textCapSentences"
+                android:padding="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!--
+                Eski konum kutusu artık kullanılmıyor.
+                Java koduyla uyum için ID korunuyor.
+            -->
+
+            <EditText
+                android:id="@+id/etBulunanKonum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- FOTOGRAF KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📷  Eşya Fotoğrafı"
+                android:textColor="#4B2DBA"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="İstersen bulduğun eşyanın fotoğrafını ekleyebilirsin."
+                android:textColor="#6E7191"
+                android:textSize="13sp" />
+
+            <ImageView
+                android:id="@+id/imgBulunanOnizleme"
+                android:layout_width="match_parent"
+                android:layout_height="175dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_input_modern"
+                android:contentDescription="Bulunan eşya fotoğraf önizlemesi"
+                android:scaleType="centerInside" />
+
+            <Button
+                android:id="@+id/btnBulunanFotografSec"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#EFE8FF"
+                android:text="📷  Fotoğraf Seç"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- KAYDET -->
+
+        <Button
+            android:id="@+id/btnBulunanKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#6F45E9"
+            android:text="Bulunan İlanını Kaydet"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- ALT YAZI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="Kaybettiğini bul, bulduğunu ulaştır."
+            android:textColor="#9387B4"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:text="KampüsEşyabul 💜"
+            android:textColor="#6F45E9"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

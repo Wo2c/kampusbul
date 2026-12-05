@@ -1,0 +1,486 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- PROFIL BASLIGI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Profilim"
+            android:textColor="#1F2350"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="KampüsEşyabul hesabın ve bilgilerin"
+            android:textColor="#6E7191"
+            android:textSize="13sp" />
+
+        <!-- KIMLIK VE PROFIL KARTI -->
+
+        <LinearLayout
+            android:id="@+id/cardKimlik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- YUVARLAK AVATAR -->
+
+                <FrameLayout
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:background="@drawable/bg_avatar_mor"
+                    android:clipToOutline="true">
+
+                    <TextView
+                        android:id="@+id/tvAvatarHarf"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="KB"
+                        android:textColor="#FFFFFF"
+                        android:textSize="25sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/ivProfilFoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="Profil fotoğrafı"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone" />
+
+                    <!-- FIRESTORE AVATARI -->
+
+                    <com.example.kampusbul.KampusProfilGorseli
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="Seçilen profil avatarı" />
+
+                </FrameLayout>
+
+                <!-- AD, EMAIL, ROZET -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvAdSoyad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yükleniyor..."
+                        android:textColor="#1F2350"
+                        android:textSize="19sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#6E7191"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvRozet"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:background="@drawable/bg_kart_mor"
+                        android:gravity="center"
+                        android:paddingStart="11dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="11dp"
+                        android:paddingBottom="6dp"
+                        android:text="E-postanı Doğrula"
+                        android:textColor="#6F45E9"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- AVATAR SECIM BUTONU -->
+
+            <Button
+                android:id="@+id/btnFotografSec"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="#F1EAFF"
+                android:text="🎭  Avatar Seç"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="Seçtiğin avatar diğer kullanıcılara da görünür. Ücretsiz planda fotoğraf yükleme kapalıdır."
+                android:textColor="#9387B4"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- EGITIM BILGILERIM -->
+
+        <LinearLayout
+            android:id="@+id/cardOkul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="17dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:text="🎓  Eğitim Bilgilerim"
+                android:textColor="#1F2350"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- UNIVERSITE -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="9dp"
+                android:paddingBottom="9dp">
+
+                <TextView
+                    android:layout_width="112dp"
+                    android:layout_height="wrap_content"
+                    android:text="🎓 Üniversite"
+                    android:textColor="#394064"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvUniversite"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:text="Yükleniyor..."
+                    android:textColor="#1F2350"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F0EDF6" />
+
+            <!-- KAMPUS -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="11dp"
+                android:paddingBottom="11dp">
+
+                <TextView
+                    android:layout_width="112dp"
+                    android:layout_height="wrap_content"
+                    android:text="⌂ Kampüs"
+                    android:textColor="#394064"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvKampus"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:text="Yükleniyor..."
+                    android:textColor="#1F2350"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F0EDF6" />
+
+            <!-- FAKULTE -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="11dp"
+                android:paddingBottom="11dp">
+
+                <TextView
+                    android:layout_width="112dp"
+                    android:layout_height="wrap_content"
+                    android:text="♧ Fakülte"
+                    android:textColor="#394064"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvFakulte"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:text="Yükleniyor..."
+                    android:textColor="#1F2350"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F0EDF6" />
+
+            <!-- BOLUM -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="11dp"
+                android:paddingBottom="11dp">
+
+                <TextView
+                    android:layout_width="112dp"
+                    android:layout_height="wrap_content"
+                    android:text="▤ Bölüm"
+                    android:textColor="#394064"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvBolum"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:text="Yükleniyor..."
+                    android:textColor="#1F2350"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- GUVENILIRLIK PUANI -->
+
+        <LinearLayout
+            android:id="@+id/cardPuan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⭐  Güvenilirlik Puanım"
+                android:textColor="#1F2350"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:gravity="center"
+                android:text="Henüz puan yok"
+                android:textColor="#4B2DBA"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDegerlendirmeSayisi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="0 değerlendirme"
+                android:textColor="#6E7191"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Puanlar doğrulanmış eşya teslimlerinden sonra oluşacak."
+                android:textColor="#9387B4"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- YORUMLARIM -->
+
+        <LinearLayout
+            android:id="@+id/cardYorumlar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💬  Yorumlarım"
+                android:textColor="#1F2350"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Eşya tesliminden sonra aldığın değerlendirmeler"
+                android:textColor="#6E7191"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/layoutYorumlar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvYorumBos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_input_modern"
+                    android:gravity="center"
+                    android:minHeight="74dp"
+                    android:padding="14dp"
+                    android:text="Henüz yorum yapılmamış."
+                    android:textColor="#6E7191"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- HESAP ISLEMLERI -->
+
+        <LinearLayout
+            android:id="@+id/cardIslemler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:text="⚙  Hesap İşlemleri"
+                android:textColor="#1F2350"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnProfiliDuzenle"
+                android:layout_width="match_parent"
+                android:layout_height="49dp"
+                android:backgroundTint="#6F45E9"
+                android:text="⚙  Ayarlar"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnBenimIlanlarim"
+                android:layout_width="match_parent"
+                android:layout_height="49dp"
+                android:layout_marginTop="9dp"
+                android:backgroundTint="#EFE8FF"
+                android:text="📋  Benim İlanlarım"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnCikisYap"
+                android:layout_width="match_parent"
+                android:layout_height="49dp"
+                android:layout_marginTop="9dp"
+                android:backgroundTint="#FCE8E8"
+                android:text="Çıkış Yap"
+                android:textAllCaps="false"
+                android:textColor="#B42336"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <!-- ALT SLOGAN -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="KampüsEşyabul 💜"
+            android:textColor="#9387B4"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

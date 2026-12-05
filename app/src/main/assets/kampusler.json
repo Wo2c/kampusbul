@@ -1,0 +1,54 @@
+
+{
+  "kampusler": [
+    {
+      "id": "ankara-tandogan",
+      "universiteKodu": "1011",
+      "ad": "Tandoğan Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Çankaya"
+    },
+    {
+      "id": "ankara-cebeci",
+      "universiteKodu": "1011",
+      "ad": "Cebeci Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Çankaya"
+    },
+    {
+      "id": "ankara-diskapi",
+      "universiteKodu": "1011",
+      "ad": "Dışkapı Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Altındağ"
+    },
+    {
+      "id": "ankara-golbasi",
+      "universiteKodu": "1011",
+      "ad": "Gölbaşı 50. Yıl Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Gölbaşı"
+    },
+    {
+      "id": "ankara-kecioren",
+      "universiteKodu": "1011",
+      "ad": "Keçiören Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Keçiören"
+    },
+    {
+      "id": "ankara-beypazari",
+      "universiteKodu": "1011",
+      "ad": "Beypazarı Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Beypazarı"
+    },
+    {
+      "id": "ankara-kalekik",
+      "universiteKodu": "1011",
+      "ad": "Kalecik Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Kalecik"
+    }
+  ]
+}

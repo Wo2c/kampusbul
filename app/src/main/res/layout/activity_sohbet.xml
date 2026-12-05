@@ -1,0 +1,176 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- SOHBET BASLIGI -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_white"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/tvSohbetBaslik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💬 Sohbet"
+            android:textColor="#1F2350"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Özel mesajlaşma"
+            android:textColor="#6E7191"
+            android:textSize="12sp" />
+
+        <!-- ARAMA ISTEGI -->
+
+        <Button
+            android:id="@+id/btnAramaIstegi"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6F45E9"
+            android:text="📞 Arama İste"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvAramaDurumu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:text="Arama yapmak için karşı taraftan izin iste."
+            android:textColor="#6E7191"
+            android:textSize="13sp" />
+
+        <!-- ARAMA ONAY BUTONLARI -->
+
+        <LinearLayout
+            android:id="@+id/panelArama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnAramaKabul"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#16A34A"
+                android:text="✓ Kabul Et"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnAramaReddet"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="#FCE8E8"
+                android:text="Reddet"
+                android:textAllCaps="false"
+                android:textColor="#B42336"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnTelefonlaAra"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#6F45E9"
+                android:text="📞 Telefonla Ara"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnIzniGeriCek"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#FCE8E8"
+                android:text="Arama İznini Geri Çek"
+                android:textAllCaps="false"
+                android:textColor="#B42336"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- MESAJLAR -->
+
+    <ScrollView
+        android:id="@+id/scrollMesajlar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/layoutMesajlar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp" />
+
+    </ScrollView>
+
+    <!-- MESAJ YAZMA ALANI -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <EditText
+            android:id="@+id/etMesaj"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_modern"
+            android:hint="Mesaj yaz..."
+            android:inputType="textCapSentences|textMultiLine"
+            android:maxLength="1000"
+            android:maxLines="4"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textColor="#1F2350"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp" />
+
+
+        <Button
+            android:id="@+id/btnMesajGonder"
+            android:layout_width="90dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#6F45E9"
+            android:minWidth="0dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:gravity="center"
+            android:text="Gönder"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+
+    </LinearLayout>
+
+</LinearLayout>

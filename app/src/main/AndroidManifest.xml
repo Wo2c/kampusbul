@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Firebase internet izni -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- QR kod okutma kamera izni -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- KampüsBul bildirim izinleri -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Kamerası olmayan cihazlarda da uygulama kurulabilsin -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Kampusbul">
+
+        <!-- Firebase otomatik bildirim servisi -->
+        <service
+            android:name=".KampusBildirimService"
+            android:exported="false">
+
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+
+        </service>
+
+        <!-- Açılış ekranı -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Giriş ekranı -->
+        <activity
+            android:name=".GirisActivity"
+            android:exported="false" />
+
+        <!-- Kayıt ekranı -->
+        <activity
+            android:name=".KayitActivity"
+            android:exported="false" />
+
+        <!-- Ana sayfa -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Kayıp eşya ilanı -->
+        <activity
+            android:name=".KayipEsyaActivity"
+            android:exported="false" />
+
+        <!-- Bulunan eşya ilanı -->
+        <activity
+            android:name=".BulunanEsyaActivity"
+            android:exported="false" />
+
+        <!-- Akıllı eşleşmeler -->
+        <activity
+            android:name=".EslesmelerActivity"
+            android:exported="false" />
+
+        <!-- Kendi profilim -->
+        <activity
+            android:name=".ProfilActivity"
+            android:exported="false" />
+
+        <!-- Karşı tarafın kullanıcı profili -->
+        <activity
+            android:name=".KullaniciProfilActivity"
+            android:exported="false" />
+
+        <!-- İlanlarım ve teslim geçmişim -->
+        <activity
+            android:name=".BenimIlanlarimActivity"
+            android:exported="false" />
+
+        <!-- KampüsBul güvenli QR teslim -->
+        <activity
+            android:name=".QrActivity"
+            android:exported="false" />
+
+        <!-- Mesajlaşma ve telefonla arama izni -->
+        <activity
+            android:name=".SohbetActivity"
+            android:exported="false" />
+
+        <!-- Sohbet listesi -->
+        <activity
+            android:name=".SohbetlerActivity"
+            android:exported="false" />
+
+        <!-- İlan detayları -->
+        <activity
+            android:name=".IlanDetayActivity"
+            android:exported="false" />
+
+        <!-- Avatar seçimi -->
+        <activity
+            android:name=".AvatarSecActivity"
+            android:exported="false" />
+
+        <!-- Kullanıcı şikâyeti -->
+        <activity
+            android:name=".SikayetEtActivity"
+            android:exported="false" />
+
+        <!-- Yönetici paneli -->
+        <activity
+            android:name=".AdminPanelActivity"
+            android:exported="false" />
+
+        <!-- Destek ve sorun bildirme -->
+        <activity
+            android:name=".SorunBildirActivity"
+            android:exported="false" />
+
+        <!-- Bildirimler -->
+        <activity
+            android:name=".BildirimlerActivity"
+            android:exported="false" />
+
+        <!-- Cezalı kullanıcılar -->
+        <activity
+            android:name=".CezaliKullanicilarActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

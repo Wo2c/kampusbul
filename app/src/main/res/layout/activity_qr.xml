@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- KAMPUSBUL MARKASI -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛡"
+            android:textSize="52sp"
+            android:textColor="#6F45E9"
+            android:gravity="center"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KampüsBul"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#6F45E9"
+            android:gravity="center"
+            android:layout_marginTop="6dp" />
+
+        <!-- EKRAN BASLIGI -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Güvenli Teslim"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1F2350"
+            android:gravity="center"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Eşyalar gerçek sahibine güvenle ulaşsın."
+            android:textSize="15sp"
+            android:textColor="#6E7191"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- QR KOD KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Teslim QR Kodu"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1F2350"
+                android:gravity="center"
+                android:layout_marginBottom="18dp" />
+
+            <!-- QR GORSELI -->
+
+            <ImageView
+                android:id="@+id/imgQrKod"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:background="#FFFFFF"
+                android:scaleType="fitCenter"
+                android:contentDescription="KampüsBul güvenli teslim QR kodu"
+                android:layout_marginBottom="18dp" />
+
+            <!-- QR DURUM BILGISI -->
+
+            <TextView
+                android:id="@+id/tvQrBilgi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teslim bilgileri hazırlanıyor..."
+                android:textSize="15sp"
+                android:textColor="#1F2350"
+                android:gravity="center"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+        <!-- GUVENLIK BILGILERI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F0EBFF"
+            android:padding="18dp"
+            android:layout_marginTop="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔒 Güvenli Teslimat Sistemi"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#6F45E9"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="◷ QR kod 10 dakika geçerlidir."
+                android:textSize="14sp"
+                android:textColor="#1F2350"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ QR kod yalnızca bir kez kullanılabilir."
+                android:textSize="14sp"
+                android:textColor="#1F2350"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ Teslim tamamlandığında iki ilan da otomatik kapatılır."
+                android:textSize="14sp"
+                android:textColor="#1F2350"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ Teslim bilgileri güvenli şekilde kaydedilir."
+                android:textSize="14sp"
+                android:textColor="#1F2350" />
+
+        </LinearLayout>
+
+        <!-- TESLIMAT UYARISI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QR kodunu yalnızca eşyanın gerçek sahibine teslim edilmesi sırasında kullan."
+            android:textSize="13sp"
+            android:textColor="#6E7191"
+            android:gravity="center"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- ALT MARKA ALANI -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KampüsBul"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#6F45E9"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tüm kampüsler, tek platform."
+            android:textSize="12sp"
+            android:textColor="#6E7191"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

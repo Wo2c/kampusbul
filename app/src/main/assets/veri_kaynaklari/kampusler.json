@@ -1,0 +1,2166 @@
+{
+  "kampusler": [
+    {
+      "id": "ankara-tandogan",
+      "universiteKodu": "1011",
+      "ad": "Tandoğan Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Çankaya",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-cebeci",
+      "universiteKodu": "1011",
+      "ad": "Cebeci Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Çankaya",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-diskapi",
+      "universiteKodu": "1011",
+      "ad": "Dışkapı Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Altındağ",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-golbasi",
+      "universiteKodu": "1011",
+      "ad": "Gölbaşı 50. Yıl Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Gölbaşı",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-kecioren",
+      "universiteKodu": "1011",
+      "ad": "Keçiören Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Keçiören",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-beypazari",
+      "universiteKodu": "1011",
+      "ad": "Beypazarı Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "ankara-kalekik",
+      "universiteKodu": "1011",
+      "ad": "Kalecik Yerleşkesi",
+      "il": "Ankara",
+      "ilce": "Kalecik",
+      "universite": "Ankara Üniversitesi"
+    },
+    {
+      "id": "adres-1a132e9546fe16f9",
+      "universite": "ABDULLAH GÜL ÜNİVERSİTESİ",
+      "ad": "Sümer Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-06b49d9ec71496be",
+      "universite": "AFYON KOCATEPE ÜNİVERSİTESİ",
+      "ad": "Ahmet Necdet Sezer Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-58032ca4cad84e26",
+      "universite": "AMASYA ÜNİVERSİTESİ",
+      "ad": "Milli Hakimiyet Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-173e5af30d8dcd75",
+      "universite": "ANADOLU ÜNİVERSİTESİ",
+      "ad": "Yunus Emre Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e14b6451dbbddea4",
+      "universite": "ARDAHAN ÜNİVERSİTESİ",
+      "ad": "Yenisey Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-4cdf1845bf23e993",
+      "universite": "ATILIM ÜNİVERSİTESİ",
+      "ad": "İncek Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f1d8793793e3f78f",
+      "universite": "BALIKESİR ÜNİVERSİTESİ",
+      "ad": "Çağış Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fcd1a8bfafa94831",
+      "universite": "BAŞKENT ÜNİVERSİTESİ",
+      "ad": "Bağlıca Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-678bb94abfa9f44d",
+      "universite": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
+      "ad": "Gölköy Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-10ba18b28e57c67a",
+      "universite": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
+      "ad": "İstiklal Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5d18d5dc132e42ca",
+      "universite": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "ad": "Görükle Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9a94eb3764970ea2",
+      "universite": "BİTLİS EREN ÜNİVERSİTESİ",
+      "ad": "Rahva Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9f0e9a6bce33a919",
+      "universite": "DÜZCE ÜNİVERSİTESİ",
+      "ad": "Beçi Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5a4c0c0b2913782d",
+      "universite": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ",
+      "ad": "Meşelik Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-566a9f4e7c5b09df",
+      "universite": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+      "ad": "İki Eylül Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9a26e2cb28f730f4",
+      "universite": "HARRAN ÜNİVERSİTESİ",
+      "ad": "Osmanbey Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-364f5117f3cc6e26",
+      "universite": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
+      "ad": "Tayfur Sökmen Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-298cd27cd8c43923",
+      "universite": "HİTİT ÜNİVERSİTESİ",
+      "ad": "Kuzey Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b8a5d20d07232577",
+      "universite": "IĞDIR ÜNİVERSİTESİ",
+      "ad": "Şehit Bülent Yurtseven Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-76e42bbfe97e7595",
+      "universite": "KARABÜK ÜNİVERSİTESİ",
+      "ad": "Demir Çelik Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-a84b2bd042434222",
+      "universite": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
+      "ad": "Yunus Emre Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-30fd47677000d699",
+      "universite": "KASTAMONU ÜNİVERSİTESİ",
+      "ad": "Kuzeykent Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b36f846979721196",
+      "universite": "KAYSERİ ÜNİVERSİTESİ",
+      "ad": "15 Temmuz Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-99484d11fa82a315",
+      "universite": "KIRKLARELİ ÜNİVERSİTESİ",
+      "ad": "Kayalı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3e07991a2af2b37f",
+      "universite": "KOCAELİ ÜNİVERSİTESİ",
+      "ad": "Umuttepe Merkez Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-21636b748e281d06",
+      "universite": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
+      "ad": "Evliya Çelebi Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-1335e73f86b5ad5b",
+      "universite": "MARDİN ARTUKLU ÜNİVERSİTESİ",
+      "ad": "Yenişehir Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c84f1d28fd59a453",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Göztepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-1393de4f4b537587",
+      "universite": "MERSİN ÜNİVERSİTESİ",
+      "ad": "Çiftlikköy Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-a435214d758b2706",
+      "universite": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-95d72307151718cd",
+      "universite": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+      "ad": "Kurupelit Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3b13a874dbf5243b",
+      "universite": "ORDU ÜNİVERSİTESİ",
+      "ad": "Cumhuriyet Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5c4a0db004eea2c7",
+      "universite": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ",
+      "ad": "Karacaoğlan Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3084692022a7a68e",
+      "universite": "PAMUKKALE ÜNİVERSİTESİ",
+      "ad": "Kınıklı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-959ea475a7aac01d",
+      "universite": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+      "ad": "Zihni Derin Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ca63580213de9440",
+      "universite": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+      "ad": "Esentepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0196b8490e997332",
+      "universite": "SAKARYA ÜNİVERSİTESİ",
+      "ad": "Esentepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-43580627daa16c55",
+      "universite": "SELÇUK ÜNİVERSİTESİ",
+      "ad": "Alaaddin Keykubat Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-830f8271d4a70ebb",
+      "universite": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
+      "ad": "Batı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2243c26e4b873812",
+      "universite": "SİİRT ÜNİVERSİTESİ",
+      "ad": "Kezer Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5c984d651721b1f3",
+      "universite": "TOKAT GAZİOSMANPAŞA ÜNİVERSİTESİ",
+      "ad": "Taşlıçiftlik Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-039594898e51cd3c",
+      "universite": "TOROS ÜNİVERSİTESİ",
+      "ad": "Bahçelievler Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f0b7f8481a8ddb46",
+      "universite": "TRAKYA ÜNİVERSİTESİ",
+      "ad": "Balkan Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-53d8af4a8b46b894",
+      "universite": "UŞAK ÜNİVERSİTESİ",
+      "ad": "1 Eylül Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-010d199c6b8aaf73",
+      "universite": "YALOVA ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fa85e806a9425458",
+      "universite": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
+      "ad": "Terzioğlu Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ecbdab773710f400",
+      "universite": "ÇANKAYA ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6f8ad84e4c3dc24c",
+      "universite": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ",
+      "ad": "Uluyazı Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6eafc69d494fef41",
+      "universite": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ad124caea771bdd9",
+      "universite": "İSTANBUL AYDIN ÜNİVERSİTESİ",
+      "ad": "Florya Halit Aydın Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-73aabe17c6a3380e",
+      "universite": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+      "ad": "Ataköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0cba135677215935",
+      "universite": "İSTANBUL OKAN ÜNİVERSİTESİ",
+      "ad": "Tuzla Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c625c68521a01f85",
+      "universite": "İSTANBUL SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Sütlüce Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9c6faf1cb277c81b",
+      "universite": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+      "ad": "Ayazağa Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-1614c8f97901fc88",
+      "universite": "İSTANBUL YENİ YÜZYIL ÜNİVERSİTESİ",
+      "ad": "Topkapı Dr. Azmi Ofluoğlu Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8839726dfcd18f8a",
+      "universite": "İSTANBUL ÜNİVERSİTESİ",
+      "ad": "Beyazıt Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-676e9d4695acb824",
+      "universite": "İSTİNYE ÜNİVERSİTESİ",
+      "ad": "Topkapı Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d07b099c4d1b68cb",
+      "universite": "İZMİR BAKIRÇAY ÜNİVERSİTESİ",
+      "ad": "Seyrek Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-89960e3bfd72c2f4",
+      "universite": "İZMİR KATİP ÇELEBİ ÜNİVERSİTESİ",
+      "ad": "Çiğli Ana Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-440125c41e902a34",
+      "universite": "ŞIRNAK ÜNİVERSİTESİ",
+      "ad": "Mehmet Emin Acar Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-4df399094577bf36",
+      "universite": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
+      "ad": "Cikcilli Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f5099d8272251079",
+      "universite": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
+      "ad": "Kestel Ana Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0fdf466ea5fece89",
+      "universite": "ALTINBAŞ ÜNİVERSİTESİ",
+      "ad": "Bakırköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-bb211e1353f98280",
+      "universite": "ALTINBAŞ ÜNİVERSİTESİ",
+      "ad": "Gayrettepe Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c00bc71d9f4b3616",
+      "universite": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+      "ad": "Beşevler Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-a0ce9ee9470161f8",
+      "universite": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+      "ad": "Gölbaşı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-195b2b0b91c6749a",
+      "universite": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+      "ad": "Polatlı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-df99fdbeb475d024",
+      "universite": "ANKARA MEDİPOL ÜNİVERSİTESİ",
+      "ad": "Altındağ Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-92d621ec0593b8a9",
+      "universite": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+      "ad": "Cinnah Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-021d0bec631a65f0",
+      "universite": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+      "ad": "Etlik Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-499cbe7b977a5371",
+      "universite": "ANTALYA BİLİM ÜNİVERSİTESİ",
+      "ad": "Döşemealtı Ana Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c4ad3bf07298f460",
+      "universite": "ANTALYA BİLİM ÜNİVERSİTESİ",
+      "ad": "Güllük Şehir Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-eb42713b002f0930",
+      "universite": "AVRASYA ÜNİVERSİTESİ",
+      "ad": "Pelitli Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-658b8a9d335248b2",
+      "universite": "AVRASYA ÜNİVERSİTESİ",
+      "ad": "Yomra Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8c15c02368160966",
+      "universite": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "ad": "Merkez Külliyesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8ec16c5395ba7936",
+      "universite": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "ad": "Beşiktaş Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e769820590db26d3",
+      "universite": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "ad": "Galata Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6fd6f4865935b590",
+      "universite": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "ad": "Göztepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-15db7dfba3f28cbd",
+      "universite": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "ad": "Kemerburgaz Future Campus",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0679be1be5252f12",
+      "universite": "BALIKESİR ÜNİVERSİTESİ",
+      "ad": "Necatibey Eğitim Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2bc26395208ada8e",
+      "universite": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Bandırma Ana Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f88fa1ca052b7a75",
+      "universite": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Gönen Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7888d7d6e629ca65",
+      "universite": "BATMAN ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6f2820f445332512",
+      "universite": "BAŞKENT ÜNİVERSİTESİ",
+      "ad": "Bahçelievler Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-346940bef466371e",
+      "universite": "BEYKOZ ÜNİVERSİTESİ",
+      "ad": "Kavacık Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2189d6abc68d3723",
+      "universite": "BEZM-İ ÂLEM VAKIF ÜNİVERSİTESİ",
+      "ad": "Eyüpsultan Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e153c1f352ad66b1",
+      "universite": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "ad": "Güney Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fa8785fa5f073fdd",
+      "universite": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "ad": "Hisar Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7350a55c32e9e28e",
+      "universite": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "ad": "Kandilli Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9e44c2f77d3441c0",
+      "universite": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "ad": "Kuzey Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e4dc83317a39e067",
+      "universite": "BURSA TEKNİK ÜNİVERSİTESİ",
+      "ad": "Yıldırım Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d80ee5cda92d91d4",
+      "universite": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "ad": "Ali Osman Sönmez Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fe63840568d0c549",
+      "universite": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "ad": "Fethiye Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e3170e2894c88136",
+      "universite": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "ad": "Gemlik Asım Kocabıyık Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2513f6e33043aaa7",
+      "universite": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "ad": "İnegöl Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0af29fdce7b4fec3",
+      "universite": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "ad": "15 Temmuz Sağlık Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-410d925d5834d485",
+      "universite": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Alsancak Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7d0778929075b904",
+      "universite": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Buca Eğitim Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-82c1d828d8879525",
+      "universite": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Dokuzçeşmeler Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-83e28e46eee5462e",
+      "universite": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "ad": "Tınaztepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3f6eefaffd7caf04",
+      "universite": "DOĞUŞ ÜNİVERSİTESİ",
+      "ad": "Çengelköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5b2eef7c7467961f",
+      "universite": "DOĞUŞ ÜNİVERSİTESİ",
+      "ad": "Dudullu Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-4ad1f1e73d11f228",
+      "universite": "EGE ÜNİVERSİTESİ",
+      "ad": "Bornova Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f329bcd3c00e1c1f",
+      "universite": "ERCİYES ÜNİVERSİTESİ",
+      "ad": "Develi Seyrani Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ea3a279eeebc99f2",
+      "universite": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ",
+      "ad": "Bademlik Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6308827c3cb4337b",
+      "universite": "GAZİ ÜNİVERSİTESİ",
+      "ad": "Gölbaşı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-becec41b16147bfc",
+      "universite": "GAZİ ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-81828cc7dd853f88",
+      "universite": "GAZİANTEP ÜNİVERSİTESİ",
+      "ad": "Nizip Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c2ca8c39a885fea0",
+      "universite": "GİRESUN ÜNİVERSİTESİ",
+      "ad": "Güre Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-817b3ba798022e57",
+      "universite": "HACETTEPE ÜNİVERSİTESİ",
+      "ad": "Beytepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3f8f19edf88505f9",
+      "universite": "HACETTEPE ÜNİVERSİTESİ",
+      "ad": "Sıhhiye Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-428b77875d533842",
+      "universite": "HALİÇ ÜNİVERSİTESİ",
+      "ad": "5. Levent Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-22d202286c5cf11a",
+      "universite": "HASAN KALYONCU ÜNİVERSİTESİ",
+      "ad": "Havalimanı Yolu Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b5ea871e0f75e3ed",
+      "universite": "IĞDIR ÜNİVERSİTESİ",
+      "ad": "Karaağaç Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f73d729c979f0464",
+      "universite": "IŞIK ÜNİVERSİTESİ",
+      "ad": "Maslak Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ea638f7448d8f106",
+      "universite": "KADİR HAS ÜNİVERSİTESİ",
+      "ad": "Cibali Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6c92b25470c15576",
+      "universite": "KOCAELİ ÜNİVERSİTESİ",
+      "ad": "Anıtpark Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-49a097902227fbda",
+      "universite": "KOCAELİ ÜNİVERSİTESİ",
+      "ad": "Arslanbey Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-731c95b148c51865",
+      "universite": "KOCAELİ ÜNİVERSİTESİ",
+      "ad": "Karamürsel Gazanfer Bilge Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8774a77ae2052ccf",
+      "universite": "KONYA TEKNİK ÜNİVERSİTESİ",
+      "ad": "Gelişim Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c409acd419107284",
+      "universite": "KOÇ ÜNİVERSİTESİ",
+      "ad": "İstinye Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d31aa15c071afceb",
+      "universite": "LOKMAN HEKİM ÜNİVERSİTESİ",
+      "ad": "Söğütözü Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-adee4cec67bb2c12",
+      "universite": "MANİSA CELÂL BAYAR ÜNİVERSİTESİ",
+      "ad": "Şehit Prof. Dr. İlhan Varank Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-54ebffb386cb0657",
+      "universite": "MANİSA CELÂL BAYAR ÜNİVERSİTESİ",
+      "ad": "Uncubozköy Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8bc60b59cbcc394f",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Acıbadem Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-acbba6f4b9f199cc",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Anadoluhisarı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7ebeecdcd714575e",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Bağlarbaşı Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d706ac213a427151",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Başıbüyük Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f789494c8af37774",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Mehmet Genç Külliyesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-0fa8436dfd8500be",
+      "universite": "MARMARA ÜNİVERSİTESİ",
+      "ad": "Recep Tayyip Erdoğan Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-6c0213654a7c1563",
+      "universite": "MEF ÜNİVERSİTESİ",
+      "ad": "Maslak Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-40b6fdf76a2629c9",
+      "universite": "MERSİN ÜNİVERSİTESİ",
+      "ad": "Yenişehir Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7ad463a1a9622448",
+      "universite": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
+      "ad": "Kötekli Ana Kampüs",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-891c6286d95867d3",
+      "universite": "MİMAR SİNAN GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "ad": "Bomonti Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5e6adbd024b84197",
+      "universite": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+      "ad": "15 Temmuz Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-294ec18ff543823f",
+      "universite": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+      "ad": "Ahmet Keleşoğlu Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-83e03bad35315aad",
+      "universite": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+      "ad": "Köyceğiz Ana Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b4229c254dd6fafc",
+      "universite": "NUH NACİ YAZGAN ÜNİVERSİTESİ",
+      "ad": "Kocasinan Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b6eef249450224e3",
+      "universite": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+      "ad": "Çarşamba Mustafa Kemal Güneşdoğdu Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-4c7620ffb2ab9205",
+      "universite": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
+      "ad": "ODTÜ Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8b5d3c8405fe813d",
+      "universite": "OSTİM TEKNİK ÜNİVERSİTESİ",
+      "ad": "Yenimahalle Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f5dfb0a4a79db2fb",
+      "universite": "SAKARYA ÜNİVERSİTESİ",
+      "ad": "Hendek Eğitim Fakültesi Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-37689b7548538808",
+      "universite": "SAMSUN ÜNİVERSİTESİ",
+      "ad": "Canik Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-bed780cb7833990e",
+      "universite": "SANKO ÜNİVERSİTESİ",
+      "ad": "Şehitkamil Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-14ab62db69264811",
+      "universite": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "ad": "Haydarpaşa Külliyesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-231be523e1d75aba",
+      "universite": "TARSUS ÜNİVERSİTESİ",
+      "ad": "Tarsus Ana Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-bf6f33f972e13250",
+      "universite": "TOROS ÜNİVERSİTESİ",
+      "ad": "45 Evler Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-8b4effd7b1081c81",
+      "universite": "TOROS ÜNİVERSİTESİ",
+      "ad": "Mezitli Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-dcb058cb15ab9b06",
+      "universite": "TRABZON ÜNİVERSİTESİ",
+      "ad": "Fatih Ana Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-871e15291fe8ed02",
+      "universite": "TRAKYA ÜNİVERSİTESİ",
+      "ad": "Ayşekadın Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b1595e27f10983ef",
+      "universite": "TÜRK-ALMAN ÜNİVERSİTESİ",
+      "ad": "Beykoz Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2a718129fd4177cf",
+      "universite": "UFUK ÜNİVERSİTESİ",
+      "ad": "Balgat Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3524a6bffeb7fbe8",
+      "universite": "UFUK ÜNİVERSİTESİ",
+      "ad": "İncek Dr. Rıdvan Ege Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-1cf36b1bc996ec0b",
+      "universite": "YAŞAR ÜNİVERSİTESİ",
+      "ad": "Bornova Selçuk Yaşar Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-882b40f906ba47ee",
+      "universite": "YILDIZ TEKNİK ÜNİVERSİTESİ",
+      "ad": "Davutpaşa Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-e9c868d409f41009",
+      "universite": "YILDIZ TEKNİK ÜNİVERSİTESİ",
+      "ad": "Yıldız Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-86097c51c5507e76",
+      "universite": "YÜKSEK İHTİSAS ÜNİVERSİTESİ",
+      "ad": "Balgat Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-205cf5d4129e5ddf",
+      "universite": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
+      "ad": "Anafartalar Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c280fd3a7f53c1e3",
+      "universite": "ÇANKAYA ÜNİVERSİTESİ",
+      "ad": "Balgat Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5b776536017a2511",
+      "universite": "ÇUKUROVA ÜNİVERSİTESİ",
+      "ad": "Balcalı Ana Kampüs",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ca4e048b3310cdb0",
+      "universite": "ÜSKÜDAR ÜNİVERSİTESİ",
+      "ad": "Çarşı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fe8c036f0c9ca935",
+      "universite": "ÜSKÜDAR ÜNİVERSİTESİ",
+      "ad": "Güney Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-42cf34371fd2044f",
+      "universite": "ÜSKÜDAR ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ade39026478c2b0d",
+      "universite": "ÜSKÜDAR ÜNİVERSİTESİ",
+      "ad": "NP Diş Hastanesi Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-2491072e0277c042",
+      "universite": "İSTANBUL AREL ÜNİVERSİTESİ",
+      "ad": "Cevizlibağ Sağlık Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fe7e81732b5ec55e",
+      "universite": "İSTANBUL AREL ÜNİVERSİTESİ",
+      "ad": "Sefaköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-afcc4425c4b1f094",
+      "universite": "İSTANBUL AYDIN ÜNİVERSİTESİ",
+      "ad": "Kadıköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fff866bdb8ec682e",
+      "universite": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+      "ad": "Ayazağa - Maslak Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-70e904b434087b46",
+      "universite": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+      "ad": "Hadımköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-74fe454f9717f0b3",
+      "universite": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+      "ad": "Taksim Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b9c6b057cbbfe68f",
+      "universite": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "ad": "Dolapdere Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fb15a54143712e52",
+      "universite": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "ad": "Kuştepe Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ba4d5fd42e1a77dc",
+      "universite": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "ad": "Santralİstanbul Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-76ce068633ea3b8a",
+      "universite": "İSTANBUL ESENYURT ÜNİVERSİTESİ",
+      "ad": "Esenyurt Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d35646b0ca71f70c",
+      "universite": "İSTANBUL GALATA ÜNİVERSİTESİ",
+      "ad": "Beyoğlu Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7a203fb6aaed607d",
+      "universite": "İSTANBUL GEDİK ÜNİVERSİTESİ",
+      "ad": "Kartal Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-3e4aa7ebe4566ff4",
+      "universite": "İSTANBUL GEDİK ÜNİVERSİTESİ",
+      "ad": "Pendik Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-19d6bfafae27e829",
+      "universite": "İSTANBUL GELİŞİM ÜNİVERSİTESİ",
+      "ad": "Avcılar Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-5b32fbe324de42a1",
+      "universite": "İSTANBUL KENT ÜNİVERSİTESİ",
+      "ad": "Kağıthane Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-38a94666b3d209a5",
+      "universite": "İSTANBUL KENT ÜNİVERSİTESİ",
+      "ad": "Taksim Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-363bd4ef63326ef0",
+      "universite": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+      "ad": "Basın Ekspres Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-9013e8627b374a6c",
+      "universite": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+      "ad": "İncirli Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-a8fc3298a261386f",
+      "universite": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+      "ad": "Şirinevler Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-38b7c37090e33b8b",
+      "universite": "İSTANBUL MEDİPOL ÜNİVERSİTESİ",
+      "ad": "Bağcılar Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-15be87bf342e6dc5",
+      "universite": "İSTANBUL MEDİPOL ÜNİVERSİTESİ",
+      "ad": "Haliç Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-d33d3e73a2c406cf",
+      "universite": "İSTANBUL MEDİPOL ÜNİVERSİTESİ",
+      "ad": "Kavacık Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-27e18bf0b96d91c2",
+      "universite": "İSTANBUL OKAN ÜNİVERSİTESİ",
+      "ad": "Kadıköy Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-80e47d3243d29412",
+      "universite": "İSTANBUL RUMELİ ÜNİVERSİTESİ",
+      "ad": "Haliç Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-cf32cb580145eaa4",
+      "universite": "İSTANBUL RUMELİ ÜNİVERSİTESİ",
+      "ad": "Silivri Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-07e7f07dee4b9427",
+      "universite": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ",
+      "ad": "Altunizade Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-f17f49ef80f6b3d6",
+      "universite": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ",
+      "ad": "Halkalı Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-1089afe20cc5dfbe",
+      "universite": "İSTANBUL SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Zeytinburnu Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-991b477f20c9dfac",
+      "universite": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+      "ad": "Gümüşsuyu Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-243ba137a3896c1c",
+      "universite": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+      "ad": "Maçka Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-da672e55a3714bba",
+      "universite": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+      "ad": "Taşkışla Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fc1e6dbdff1256c0",
+      "universite": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+      "ad": "Balat Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-c9ded9c4533d7dc0",
+      "universite": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+      "ad": "Kazlıçeşme Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ef51cbd2b3584608",
+      "universite": "İSTANBUL TİCARET ÜNİVERSİTESİ",
+      "ad": "Küçükyalı Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-611c19f9c73884cd",
+      "universite": "İSTANBUL TİCARET ÜNİVERSİTESİ",
+      "ad": "Sütlüce Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-4fbd484ab5ef1018",
+      "universite": "İSTANBUL ÜNİVERSİTESİ",
+      "ad": "Avcılar Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-b786352e5bfdbfb4",
+      "universite": "İSTANBUL ÜNİVERSİTESİ",
+      "ad": "Çapa Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-db1146b83fe866e3",
+      "universite": "İSTANBUL ÜNİVERSİTESİ",
+      "ad": "Kadıköy Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-7f513d4dcba66a71",
+      "universite": "İSTANBUL ÜNİVERSİTESİ",
+      "ad": "Laleli Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-ec11524c18c2da89",
+      "universite": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
+      "ad": "Avcılar Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-70c6199ce15815a6",
+      "universite": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
+      "ad": "Büyükçekmece Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-fcdc33278c7b39bd",
+      "universite": "İSTİNYE ÜNİVERSİTESİ",
+      "ad": "Vadi İstanbul Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-678266d6efb4b2fa",
+      "universite": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+      "ad": "Üçkuyular Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-221c9f2ad8415592",
+      "universite": "İZMİR KATİP ÇELEBİ ÜNİVERSİTESİ",
+      "ad": "Aydınlıkevler Yerleşkesi",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "adres-a0e2c651e454a8b6",
+      "universite": "İZMİR TINAZTEPE ÜNİVERSİTESİ",
+      "ad": "Buca Kampüsü",
+      "kaynak": "2025 universite adres listesi"
+    },
+    {
+      "id": "resmi-d1ce174de8695950",
+      "universite": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Sarıçam Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-862cb40e39d3ee97",
+      "universite": "ADIYAMAN ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-3e05440c80f86f7d",
+      "universite": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "ad": "Zafer Sağlık Külliyesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-f9bf6365e83f9854",
+      "universite": "AKDENİZ ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşke",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-448d8a8bd516e6f3",
+      "universite": "AKSARAY ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-5aa801b892c15287",
+      "universite": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
+      "ad": "Ulus Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-50f6657646e926a7",
+      "universite": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
+      "ad": "KKTC Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-9697e30fd3cbadd6",
+      "universite": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-f1443d944c341740",
+      "universite": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+      "ad": "Seyitler Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-53f13fef3fbe5861",
+      "universite": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+      "ad": "Arhavi Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-756cf7a55a4bddaf",
+      "universite": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+      "ad": "Hopa Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-bdd73485b837bff2",
+      "universite": "ATATÜRK ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-452b197623b244c7",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-10ab3fa405f07641",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Güney Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-eadf7bcea2931047",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Batı Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-a04faf45ad408e50",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Doğu Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-c665c20125fe84fb",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Sümer Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-feab2371a02cf5e1",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Didim-Akbük Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-e9135dc651ec64f8",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Süleyman Pekgüzel Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-83559bacbda85e51",
+      "universite": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "ad": "Muzaffer Özuysal Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-bb74898fd2dca998",
+      "universite": "BARTIN ÜNİVERSİTESİ",
+      "ad": "Kutlubey Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-5cdfa90782c517f7",
+      "universite": "BARTIN ÜNİVERSİTESİ",
+      "ad": "Ağdacı Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-0cb64d37cb2aae0e",
+      "universite": "BAYBURT ÜNİVERSİTESİ",
+      "ad": "Dede Korkut Külliyesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-ba48a779e6934e55",
+      "universite": "BAYBURT ÜNİVERSİTESİ",
+      "ad": "Demirözü Külliyesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-fd74fc303ad5c104",
+      "universite": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
+      "ad": "Gülümbe Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-22b0144414c57ae0",
+      "universite": "FIRAT ÜNİVERSİTESİ",
+      "ad": "Mühendislik Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-29f1da025338ef88",
+      "universite": "FIRAT ÜNİVERSİTESİ",
+      "ad": "Rektörlük Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-848f8542bcf68363",
+      "universite": "GALATASARAY ÜNİVERSİTESİ",
+      "ad": "Ortaköy Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-f8efefa009c40fc1",
+      "universite": "GEBZE TEKNİK ÜNİVERSİTESİ",
+      "ad": "Çayırova Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-8e2ee9535bf5f477",
+      "universite": "GÜMÜŞHANE ÜNİVERSİTESİ",
+      "ad": "Gümüşhanevi Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-7166950057087dd1",
+      "universite": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-997107eef10802c8",
+      "universite": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ",
+      "ad": "Doğu Kampüs",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-aa0502d67e6e08d2",
+      "universite": "İNÖNÜ ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-3cd734dad42e7888",
+      "universite": "İSTANBUL ATLAS ÜNİVERSİTESİ",
+      "ad": "Atlas Vadi Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-faada076f2a056a0",
+      "universite": "İSTANBUL MEDENİYET ÜNİVERSİTESİ",
+      "ad": "Kuzey Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-7debd8a4fd4a369e",
+      "universite": "İSTANBUL MEDENİYET ÜNİVERSİTESİ",
+      "ad": "Güney Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-3e4102cfd8941c2a",
+      "universite": "İZMİR EKONOMİ ÜNİVERSİTESİ",
+      "ad": "Balçova Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-855a1f6bb7a04ef6",
+      "universite": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
+      "ad": "Gülbahçe Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-b6f70bf87093c1e4",
+      "universite": "KARADENİZ TEKNİK ÜNİVERSİTESİ",
+      "ad": "Kanuni Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-abd0b2a04a36e11d",
+      "universite": "KIRIKKALE ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-1176ee9829ca2ea2",
+      "universite": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "ad": "Bağbaşı Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-4883325d8b0da99d",
+      "universite": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "ad": "Cacabey Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-599dcb90ae6c0c93",
+      "universite": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "ad": "Kaman Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-1200406e06fd1763",
+      "universite": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "ad": "Mucur Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-f0f7c21fce067bb4",
+      "universite": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "ad": "Çiçekdağı Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-6064ff39f48daee5",
+      "universite": "MALTEPE ÜNİVERSİTESİ",
+      "ad": "Marmara Eğitim Köyü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-32076fba5190a29e",
+      "universite": "MUNZUR ÜNİVERSİTESİ",
+      "ad": "Aktuluk Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-a82cd92683047a7b",
+      "universite": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ",
+      "ad": "Damat İbrahim Paşa Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-9d34963595b92151",
+      "universite": "ÖZYEĞİN ÜNİVERSİTESİ",
+      "ad": "Çekmeköy Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-aef99507e5eb11c4",
+      "universite": "PİRİ REİS ÜNİVERSİTESİ",
+      "ad": "Deniz Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-0a68ad692026e565",
+      "universite": "SABANCI ÜNİVERSİTESİ",
+      "ad": "Tuzla Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-32a5e5158d84d3c6",
+      "universite": "SİVAS CUMHURİYET ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-4a0a780f72f1fe22",
+      "universite": "TED ÜNİVERSİTESİ",
+      "ad": "Kolej Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-2038475c99277799",
+      "universite": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "TOBB ETÜ Yerleşkesi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-4eb5e420b87f6b9d",
+      "universite": "TÜRK HAVA KURUMU ÜNİVERSİTESİ",
+      "ad": "Türkkuşu Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-be1e0d965cc97344",
+      "universite": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ",
+      "ad": "Zeve Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-6b90aadd513774fe",
+      "universite": "YAKIN DOĞU ÜNİVERSİTESİ",
+      "ad": "Yakın Doğu Üniversitesi Kampüsü",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-fb64e82703d28080",
+      "universite": "YEDİTEPE ÜNİVERSİTESİ",
+      "ad": "26 Ağustos Yerleşimi",
+      "kaynak": "Üniversitelerin resmî web sayfaları (2026 kontrolü)"
+    },
+    {
+      "id": "resmi-fb05c5c13aacb060",
+      "universite": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ",
+      "ad": "Kerem Aydınlar Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-b4044ef836869ab5",
+      "universite": "ADA KENT ÜNİVERSİTESİ",
+      "ad": "Gazimağusa Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-d78a8777c5af2eb0",
+      "universite": "AKDENİZ KARPAZ ÜNİVERSİTESİ",
+      "ad": "Lefkoşa Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-c0168503bbc1bb9d",
+      "universite": "ALANYA ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-8edc45a421cbde3c",
+      "universite": "ANKARA BİLİM ÜNİVERSİTESİ",
+      "ad": "Maltepe Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-2540028fa45e69e6",
+      "universite": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "ad": "Oran Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-2b31ab58ab9c0e9d",
+      "universite": "ANTALYA BELEK ÜNİVERSİTESİ",
+      "ad": "Kadriye Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-f102e443bd72b32e",
+      "universite": "ARKIN YARATICI SANATLAR VE TASARIM ÜNİVERSİTESİ",
+      "ad": "Ana Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-e7c3d7a3128fd0fa",
+      "universite": "ATAŞEHİR ADIGÜZEL MESLEK YÜKSEKOKULU",
+      "ad": "Ataşehir Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-7b4468054c7d40ed",
+      "universite": "AZERBAYCAN DEVLET PEDAGOJİ ÜNİVERSİTESİ",
+      "ad": "Sebail Ana Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-3889f64edaf3fc57",
+      "universite": "BAHÇEŞEHİR KIBRIS ÜNİVERSİTESİ",
+      "ad": "Alayköy Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-b2033029a910bb08",
+      "universite": "BİNGÖL ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-582e38edbae7a033",
+      "universite": "BİRUNİ ÜNİVERSİTESİ",
+      "ad": "Topkapı Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-b9f42ecd39750058",
+      "universite": "DEMİROĞLU BİLİM ÜNİVERSİTESİ",
+      "ad": "Esentepe Hemşirelik Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-5aff53585546c8d4",
+      "universite": "DEMİROĞLU BİLİM ÜNİVERSİTESİ",
+      "ad": "Esentepe Merkez Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-a39f571aba40a595",
+      "universite": "DOĞU AKDENİZ ÜNİVERSİTESİ",
+      "ad": "Gazimağusa Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-09574778603de3a1",
+      "universite": "DİCLE ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-d0a4b46db0f73f13",
+      "universite": "ERZURUM TEKNİK ÜNİVERSİTESİ",
+      "ad": "Merkez Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-9200f9b09f7ba2a8",
+      "universite": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
+      "ad": "Yalnızbağ Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-d55f58cfbc5a1bb5",
+      "universite": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "ad": "Ayasofya Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-5e75a6ccca9f5a90",
+      "universite": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "ad": "Fatih Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-cf82f01eaddaf68c",
+      "universite": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "ad": "Haliç Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-4f742a4c6f30c373",
+      "universite": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "ad": "Topkapı Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-79cf8c7322d0ecc2",
+      "universite": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "ad": "Üsküdar Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-085ac4dbdeabd4c5",
+      "universite": "FENERBAHÇE ÜNİVERSİTESİ",
+      "ad": "Ataşehir Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-1d5d67fc9cfd2a3f",
+      "universite": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "GİBTÜ Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-1d9a27a5407560c1",
+      "universite": "GİRNE AMERİKAN ÜNİVERSİTESİ",
+      "ad": "Karmi Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-7a5f282656d89031",
+      "universite": "GİRNE ÜNİVERSİTESİ",
+      "ad": "Girne Üniversitesi Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-9143d71cb663a89f",
+      "universite": "HAKKARİ ÜNİVERSİTESİ",
+      "ad": "Yüksekova Meslek Yüksekokulu Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-ee42bb50c74c2820",
+      "universite": "HAKKARİ ÜNİVERSİTESİ",
+      "ad": "Zeynel Bey Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-2c566423e4875686",
+      "universite": "HOCA AHMET YESEVİ ULUSLARARASI TÜRK-KAZAK ÜNİVERSİTESİ (TÜRKİSTAN-KAZAKİSTAN)*",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-7016c893435a0fe5",
+      "universite": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+      "ad": "Kılıçarslan Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-3ea3d5c40a1ba783",
+      "universite": "KAFKAS ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-d4d36af44817fdda",
+      "universite": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ",
+      "ad": "Afşin Aşık Mahzuni Şerif Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-12e0d2114b678a38",
+      "universite": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ",
+      "ad": "Avşar Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-f637841908a16fb3",
+      "universite": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ",
+      "ad": "Göksun Arslanbey Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-ddc8f601d3e41cf3",
+      "universite": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "ad": "Elbistan Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-22835185744315cd",
+      "universite": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "ad": "Karacasu Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-a36f175217614930",
+      "universite": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "ad": "Rektörlük Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-a558541daf80fc76",
+      "universite": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "ad": "Türkoğlu Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-189da1338e827ac0",
+      "universite": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "ad": "Yamaçtepe Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-1e3fb64423d5532c",
+      "universite": "KAPADOKYA ÜNİVERSİTESİ",
+      "ad": "Mustafapaşa Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-4ffe6a75570481cc",
+      "universite": "KAPADOKYA ÜNİVERSİTESİ",
+      "ad": "Sabiha Gökçen Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-7b9ac2b62a81a649",
+      "universite": "KAPADOKYA ÜNİVERSİTESİ",
+      "ad": "Uçhisar Sanat Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-2c96cae08c354092",
+      "universite": "KAPADOKYA ÜNİVERSİTESİ",
+      "ad": "Ürgüp Fabrika Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-f19ca3a236d30177",
+      "universite": "KAPADOKYA ÜNİVERSİTESİ",
+      "ad": "Ürgüp Sağlık Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-dd8066b1a50308e5",
+      "universite": "KIBRIS AMERİKAN ÜNİVERSİTESİ",
+      "ad": "Alayköy Ana Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-ddfe7bd8822bd318",
+      "universite": "KIBRIS AMERİKAN ÜNİVERSİTESİ",
+      "ad": "Güzel Sanatlar Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-c4db4f7210611dc6",
+      "universite": "KIBRIS AYDIN ÜNİVERSİTESİ",
+      "ad": "Arapköy Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-4dd5b7386506fee5",
+      "universite": "KIBRIS BATI ÜNİVERSİTESİ",
+      "ad": "Gazimağusa Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-51c81b0ee83d64cd",
+      "universite": "KIBRIS SAĞLIK VE TOPLUM BİLİMLERİ ÜNİVERSİTESİ",
+      "ad": "Güzelyurt Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-8f56ac0db5b7c75d",
+      "universite": "KIRGIZİSTAN-TÜRKİYE MANAS ÜNİVERSİTESİ (BİŞKEK-KIRGIZİSTAN)*",
+      "ad": "Cengiz Aytmatov Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-09d66571f06a1c23",
+      "universite": "KIRGIZİSTAN-TÜRKİYE MANAS ÜNİVERSİTESİ (BİŞKEK-KIRGIZİSTAN)*",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-7b6cd3f0219d2627",
+      "universite": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Başiskele Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-a8b4e9b6c16d844e",
+      "universite": "KONYA GIDA VE TARIM ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-6a272d9b8882d782",
+      "universite": "KTO KARATAY ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-2e5a56461f1fe270",
+      "universite": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "ad": "Evliya Çelebi Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-0348657cb03053d3",
+      "universite": "KİLİS 7 ARALIK ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-9cc97c7d571fa4e4",
+      "universite": "LEFKE AVRUPA ÜNİVERSİTESİ",
+      "ad": "Lefke Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-257f70f5b46d066b",
+      "universite": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ",
+      "ad": "Battalgazi Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-04daf5200e24a54e",
+      "universite": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ",
+      "ad": "Yeşilyurt Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-f49d9f963a276e8a",
+      "universite": "MUDANYA ÜNİVERSİTESİ",
+      "ad": "Merkez Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-47b3a62eb0ba4803",
+      "universite": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
+      "ad": "Muş Alparslan Üniversitesi Külliyesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-9e44dfaa013aa976",
+      "universite": "RAUF DENKTAŞ ÜNİVERSİTESİ",
+      "ad": "Ana Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-3c4b77ebaf36f89b",
+      "universite": "SİNOP ÜNİVERSİTESİ",
+      "ad": "Kuzey Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-d212d6463a07df35",
+      "universite": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Şehir Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-dbda537298a257e5",
+      "universite": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
+      "ad": "Değirmenaltı Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-3e8134eda0df8c97",
+      "universite": "TÜRK-JAPON BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "ad": "Or-An Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-e7c3cb0932a28d9f",
+      "universite": "TİRAN NEW YORK ÜNİVERSİTESİ",
+      "ad": "Ana Kampüs",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-ad1d4ed1527b37b2",
+      "universite": "ULUSLARARASI BALKAN ÜNİVERSİTESİ",
+      "ad": "Üsküp Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-1282819f7c9d64cb",
+      "universite": "ULUSLARARASI FİNAL ÜNİVERSİTESİ",
+      "ad": "Çatalköy Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-4c8a8751a314ea43",
+      "universite": "ULUSLARARASI KIBRIS ÜNİVERSİTESİ",
+      "ad": "Haspolat Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-6ca781cd47ef63ce",
+      "universite": "ULUSLARARASI SARAYBOSNA ÜNİVERSİTESİ",
+      "ad": "Ilidža Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-bcb7d3d7b9ec4209",
+      "universite": "YOZGAT BOZOK ÜNİVERSİTESİ",
+      "ad": "Erdoğan Akdağ Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-b9ebc7c1a4b54dfc",
+      "universite": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
+      "ad": "Farabi Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-28379c5eff97ef2f",
+      "universite": "ÇAĞ ÜNİVERSİTESİ",
+      "ad": "Yaşar Bayboğan Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-1315485445ccb391",
+      "universite": "İBN HALDUN ÜNİVERSİTESİ",
+      "ad": "Bakırköy Taş Mektep Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-5fe99c093d595ad1",
+      "universite": "İBN HALDUN ÜNİVERSİTESİ",
+      "ad": "Başakşehir Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-f14dbd148081af73",
+      "universite": "İBN HALDUN ÜNİVERSİTESİ",
+      "ad": "Süleymaniye Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-a5c098c167f22c82",
+      "universite": "İSTANBUL 29 MAYIS ÜNİVERSİTESİ",
+      "ad": "Ümraniye Elmalıkent Ana Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-eaaae440069a11da",
+      "universite": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ",
+      "ad": "NeoTech Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-0d2a676b06d10975",
+      "universite": "İSTANBUL SAĞLIK VE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU",
+      "ad": "İstanbul Kampüsü",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-6aa33f3bf2bebb5c",
+      "universite": "İSTANBUL ŞİŞLİ MESLEK YÜKSEKOKULU",
+      "ad": "Esentepe Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    },
+    {
+      "id": "resmi-8089c2a0bc3fa7a3",
+      "universite": "İSTANBUL ŞİŞLİ MESLEK YÜKSEKOKULU",
+      "ad": "Maslak Yerleşkesi",
+      "kaynak": "Son kampüs paketi: resmi sayfalar ve konum bilgilerinden derleme"
+    }
+  ]
+}

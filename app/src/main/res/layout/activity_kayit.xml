@@ -1,0 +1,374 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- KAMPÜSEŞYABUL LOGOSU -->
+
+        <ImageView
+            android:layout_width="108dp"
+            android:layout_height="108dp"
+            android:layout_marginTop="24dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="fitCenter"
+            android:contentDescription="KampüsEşyabul Logosu" />
+
+        <!-- UYGULAMA ADI -->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kampüs"
+                android:textColor="#1F2350"
+                android:textSize="29sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eşyabul"
+                android:textColor="#6F45E9"
+                android:textSize="29sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- SLOGAN -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Üniversitede kaybolan eşyaların buluşma noktası"
+            android:textColor="#6E7191"
+            android:textSize="13sp" />
+
+        <!-- KAYIT KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hesap Oluştur ✨"
+                android:textColor="#1F2350"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Kampüs topluluğumuza katıl!"
+                android:textColor="#6E7191"
+                android:textSize="13sp" />
+
+            <!-- KİŞİSEL BİLGİLER -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="15dp"
+                android:text="👤  Kişisel Bilgiler"
+                android:textColor="#4B2DBA"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etAdSoyad"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Ad Soyad"
+                android:inputType="textPersonName"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etOgrenciNo"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Öğrenci Numarası"
+                android:inputType="number"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etKayitEmail"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="E-posta Adresi"
+                android:inputType="textEmailAddress"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- AYIRICI -->
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="#EEE9F7" />
+
+            <!-- ÜNİVERSİTE BİLGİLERİ -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="6dp"
+                android:text="🎓  Üniversite Bilgileri"
+                android:textColor="#4B2DBA"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="Okulunu, kampüsünü ve bölümünü seç."
+                android:textColor="#6E7191"
+                android:textSize="12sp" />
+
+            <!-- ÜNİVERSİTE -->
+
+            <AutoCompleteTextView
+                android:id="@+id/actUniversite"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_input_modern"
+                android:popupBackground="@android:color/white"
+                android:hint="Üniversite seçiniz"
+                android:inputType="textCapWords"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/btnUniversitemYok"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#EFE8FF"
+                android:text="Üniversitem Yok!"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- MANUEL ÜNİVERSİTE -->
+
+            <EditText
+                android:id="@+id/etUniversiteDiger"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Üniversitenizin tam adını yazın"
+                android:inputType="textCapWords"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <!-- KAMPÜS -->
+
+            <AutoCompleteTextView
+                android:id="@+id/actKampus"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:popupBackground="@android:color/white"
+                android:hint="Kampüs / Yerleşke seçiniz"
+                android:inputType="textCapWords"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- FAKÜLTE -->
+
+            <AutoCompleteTextView
+                android:id="@+id/actFakulte"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:popupBackground="@android:color/white"
+                android:hint="Fakülte seçiniz"
+                android:inputType="textCapWords"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- BÖLÜM -->
+
+            <AutoCompleteTextView
+                android:id="@+id/actBolum"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:popupBackground ="@android:color/white"
+                android:hint="Bölüm seçiniz"
+                android:inputType="textCapWords"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- AYIRICI -->
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="#EEE9F7" />
+
+            <!-- HESAP GÜVENLİĞİ -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="15dp"
+                android:text="🔒  Hesap Güvenliği"
+                android:textColor="#4B2DBA"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <!-- ŞİFRE -->
+
+            <EditText
+                android:id="@+id/etKayitSifre"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Şifre"
+                android:inputType="textPassword"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- ŞİFRE TEKRAR -->
+
+            <EditText
+                android:id="@+id/etSifreTekrar"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Şifre Tekrar"
+                android:inputType="textPassword"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:text="Hesap güvenliğin için güçlü bir şifre oluştur."
+                android:textColor="#9387B4"
+                android:textSize="12sp" />
+
+            <!-- HESAP OLUŞTUR -->
+
+            <Button
+                android:id="@+id/btnHesapOlustur"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#6F45E9"
+                android:text="Hesap Oluştur"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <!-- GİRİŞ SAYFASINA DÖN -->
+
+            <Button
+                android:id="@+id/btnGirisSayfasinaDon"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="#EFE8FF"
+                android:text="Zaten Hesabım Var"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- ALT SLOGAN -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="Kaybettiğini bul, bulduğunu ulaştır."
+            android:textColor="#9387B4"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

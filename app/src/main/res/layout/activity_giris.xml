@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- YENI UYGULAMA LOGOSU -->
+
+        <ImageView
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:layout_marginTop="38dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="fitCenter"
+            android:contentDescription="KampüsEşyabul Logosu" />
+
+        <!-- UYGULAMA ADI -->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kampüs"
+                android:textColor="#1F2350"
+                android:textSize="29sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eşyabul"
+                android:textColor="#6F45E9"
+                android:textSize="29sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- SLOGAN -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:gravity="center"
+            android:text="Üniversitede kaybolan eşyaların buluşma noktası"
+            android:textColor="#6E7191"
+            android:textSize="13sp" />
+
+        <!-- GIRIS KARTI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_card_white"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hoş Geldiniz 👋"
+                android:textColor="#1F2350"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="Hesabınıza giriş yaparak devam edin."
+                android:textColor="#6E7191"
+                android:textSize="13sp" />
+
+            <!-- E-POSTA -->
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="E-posta adresi"
+                android:inputType="textEmailAddress"
+                android:singleLine="true"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- SIFRE -->
+
+            <EditText
+                android:id="@+id/etSifre"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/bg_input_modern"
+                android:hint="Şifre"
+                android:inputType="textPassword"
+                android:singleLine="true"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColor="#1F2350"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp" />
+
+            <!-- BENI HATIRLA -->
+
+            <CheckBox
+                android:id="@+id/cbBeniHatirla"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:buttonTint="#6F45E9"
+                android:text="Beni Hatırla"
+                android:textColor="#1F2350"
+                android:textSize="13sp" />
+
+            <!-- GIRIS BUTONU -->
+
+            <Button
+                android:id="@+id/btnGirisYap"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#6F45E9"
+                android:text="Giriş Yap"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Sifremi Unuttum bağlantısı
+                 GirisActivity.java tarafından
+                 dinamik olarak ekleniyorsa
+                 burada tekrar oluşturulmaz. -->
+
+            <!-- KAYIT BUTONU -->
+
+            <Button
+                android:id="@+id/btnKayitOl"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="#EFE8FF"
+                android:text="Yeni Hesap Oluştur"
+                android:textAllCaps="false"
+                android:textColor="#4B2DBA"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- ALT ACIKLAMA -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="Kaybettiğini bul, bulduğunu ulaştır."
+            android:textColor="#9387B4"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

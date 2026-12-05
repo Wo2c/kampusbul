@@ -1,0 +1,1644 @@
+{
+  "universiteler": [
+    {
+      "id": "abdullah-gul-unİversİtesİ",
+      "ad": "ABDULLAH GÜL ÜNİVERSİTESİ",
+      "il": "Kayseri",
+      "ilKodu": "38",
+      "tur": "Devlet",
+      "yokKodu": "1065"
+    },
+    {
+      "id": "acibadem-mehmet-alİ-aydinlar-unİversİtesİ",
+      "ad": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2001"
+    },
+    {
+      "id": "adana-alparslan-turkes-bİlİm-ve-teknolojİ-unİversİtesİ",
+      "ad": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "Adana",
+      "ilKodu": "01",
+      "tur": "Devlet",
+      "yokKodu": "1104"
+    },
+    {
+      "id": "adiyaman-unİversİtesİ",
+      "ad": "ADIYAMAN ÜNİVERSİTESİ",
+      "il": "Adıyaman",
+      "ilKodu": "02",
+      "tur": "Devlet",
+      "yokKodu": "1002"
+    },
+    {
+      "id": "afyonkarahİsar-saglik-bİlİmlerİ-unİversİtesİ",
+      "ad": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "il": "Afyonkarahisar",
+      "ilKodu": "03",
+      "tur": "Devlet",
+      "yokKodu": "1126"
+    },
+    {
+      "id": "afyon-kocatepe-unİversİtesİ",
+      "ad": "AFYON KOCATEPE ÜNİVERSİTESİ",
+      "il": "Afyonkarahisar",
+      "ilKodu": "03",
+      "tur": "Devlet",
+      "yokKodu": "1004"
+    },
+    {
+      "id": "agri-İbrahİm-cecen-unİversİtesİ",
+      "ad": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "il": "Ağrı",
+      "ilKodu": "04",
+      "tur": "Devlet",
+      "yokKodu": "1005"
+    },
+    {
+      "id": "akdenİz-unİversİtesİ",
+      "ad": "AKDENİZ ÜNİVERSİTESİ",
+      "il": "Antalya",
+      "ilKodu": "07",
+      "tur": "Devlet",
+      "yokKodu": "1007"
+    },
+    {
+      "id": "aksaray-unİversİtesİ",
+      "ad": "AKSARAY ÜNİVERSİTESİ",
+      "il": "Aksaray",
+      "ilKodu": "68",
+      "tur": "Devlet",
+      "yokKodu": "1008"
+    },
+    {
+      "id": "alanya-alaaddİn-keykubat-unİversİtesİ",
+      "ad": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
+      "il": "Antalya",
+      "ilKodu": "07",
+      "tur": "Devlet",
+      "yokKodu": "1105"
+    },
+    {
+      "id": "alanya-unİversİtesİ",
+      "ad": "ALANYA ÜNİVERSİTESİ",
+      "il": "Antalya",
+      "ilKodu": "07",
+      "tur": "Vakıf",
+      "yokKodu": "2101"
+    },
+    {
+      "id": "altinbas-unİversİtesİ",
+      "ad": "ALTINBAŞ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2029"
+    },
+    {
+      "id": "amasya-unİversİtesİ",
+      "ad": "AMASYA ÜNİVERSİTESİ",
+      "il": "Amasya",
+      "ilKodu": "05",
+      "tur": "Devlet",
+      "yokKodu": "1009"
+    },
+    {
+      "id": "anadolu-unİversİtesİ",
+      "ad": "ANADOLU ÜNİVERSİTESİ",
+      "il": "Eskişehir",
+      "ilKodu": "26",
+      "tur": "Devlet",
+      "yokKodu": "1010"
+    },
+    {
+      "id": "ankara-bİlİm-unİversİtesİ",
+      "ad": "ANKARA BİLİM ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2095"
+    },
+    {
+      "id": "ankara-haci-bayram-velİ-unİversİtesİ",
+      "ad": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1117"
+    },
+    {
+      "id": "ankara-medİpol-unİversİtesİ",
+      "ad": "ANKARA MEDİPOL ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2092"
+    },
+    {
+      "id": "ankara-muzİk-ve-guzel-sanatlar-unİversİtesİ",
+      "ad": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1128"
+    },
+    {
+      "id": "ankara-sosyal-bİlİmler-unİversİtesİ",
+      "ad": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1109"
+    },
+    {
+      "id": "ankara-unİversİtesİ",
+      "ad": "ANKARA ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1011"
+    },
+    {
+      "id": "ankara-yildirim-beyazit-unİversİtesİ",
+      "ad": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1100"
+    },
+    {
+      "id": "antalya-belek-unİversİtesİ",
+      "ad": "ANTALYA BELEK ÜNİVERSİTESİ",
+      "il": "Antalya",
+      "ilKodu": "07",
+      "tur": "Vakıf",
+      "yokKodu": "2102"
+    },
+    {
+      "id": "antalya-bİlİm-unİversİtesİ",
+      "ad": "ANTALYA BİLİM ÜNİVERSİTESİ",
+      "il": "Antalya",
+      "ilKodu": "07",
+      "tur": "Vakıf",
+      "yokKodu": "2064"
+    },
+    {
+      "id": "ardahan-unİversİtesİ",
+      "ad": "ARDAHAN ÜNİVERSİTESİ",
+      "il": "Ardahan",
+      "ilKodu": "75",
+      "tur": "Devlet",
+      "yokKodu": "1012"
+    },
+    {
+      "id": "artvİn-coruh-unİversİtesİ",
+      "ad": "ARTVİN ÇORUH ÜNİVERSİTESİ",
+      "il": "Artvin",
+      "ilKodu": "08",
+      "tur": "Devlet",
+      "yokKodu": "1013"
+    },
+    {
+      "id": "atasehİr-adiguzel-meslek-yuksekokulu",
+      "ad": "ATAŞEHİR ADIGÜZEL MESLEK YÜKSEKOKULU",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2074"
+    },
+    {
+      "id": "ataturk-unİversİtesİ",
+      "ad": "ATATÜRK ÜNİVERSİTESİ",
+      "il": "Erzurum",
+      "ilKodu": "25",
+      "tur": "Devlet",
+      "yokKodu": "1014"
+    },
+    {
+      "id": "atilim-unİversİtesİ",
+      "ad": "ATILIM ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2002"
+    },
+    {
+      "id": "avrasya-unİversİtesİ",
+      "ad": "AVRASYA ÜNİVERSİTESİ",
+      "il": "Trabzon",
+      "ilKodu": "61",
+      "tur": "Vakıf",
+      "yokKodu": "2003"
+    },
+    {
+      "id": "aydin-adnan-menderes-unİversİtesİ",
+      "ad": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "il": "Aydın",
+      "ilKodu": "09",
+      "tur": "Devlet",
+      "yokKodu": "1003"
+    },
+    {
+      "id": "bahcesehİr-unİversİtesİ",
+      "ad": "BAHÇEŞEHİR ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2005"
+    },
+    {
+      "id": "balikesİr-unİversİtesİ",
+      "ad": "BALIKESİR ÜNİVERSİTESİ",
+      "il": "Balıkesir",
+      "ilKodu": "10",
+      "tur": "Devlet",
+      "yokKodu": "1015"
+    },
+    {
+      "id": "bandirma-onyedİ-eylul-unİversİtesİ",
+      "ad": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "il": "Balıkesir",
+      "ilKodu": "10",
+      "tur": "Devlet",
+      "yokKodu": "1106"
+    },
+    {
+      "id": "bartin-unİversİtesİ",
+      "ad": "BARTIN ÜNİVERSİTESİ",
+      "il": "Bartın",
+      "ilKodu": "74",
+      "tur": "Devlet",
+      "yokKodu": "1016"
+    },
+    {
+      "id": "baskent-unİversİtesİ",
+      "ad": "BAŞKENT ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2006"
+    },
+    {
+      "id": "batman-unİversİtesİ",
+      "ad": "BATMAN ÜNİVERSİTESİ",
+      "il": "Batman",
+      "ilKodu": "72",
+      "tur": "Devlet",
+      "yokKodu": "1017"
+    },
+    {
+      "id": "bayburt-unİversİtesİ",
+      "ad": "BAYBURT ÜNİVERSİTESİ",
+      "il": "Bayburt",
+      "ilKodu": "69",
+      "tur": "Devlet",
+      "yokKodu": "1018"
+    },
+    {
+      "id": "beykoz-unİversİtesİ",
+      "ad": "BEYKOZ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2008"
+    },
+    {
+      "id": "bezm-İ-lem-vakif-unİversİtesİ",
+      "ad": "BEZM-İ ÂLEM VAKIF ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2009"
+    },
+    {
+      "id": "bİlecİk-seyh-edebalİ-unİversİtesİ",
+      "ad": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
+      "il": "Bilecik",
+      "ilKodu": "11",
+      "tur": "Devlet",
+      "yokKodu": "1019"
+    },
+    {
+      "id": "bİngol-unİversİtesİ",
+      "ad": "BİNGÖL ÜNİVERSİTESİ",
+      "il": "Bingöl",
+      "ilKodu": "12",
+      "tur": "Devlet",
+      "yokKodu": "1020"
+    },
+    {
+      "id": "bİrunİ-unİversİtesİ",
+      "ad": "BİRUNİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2076"
+    },
+    {
+      "id": "bİtlİs-eren-unİversİtesİ",
+      "ad": "BİTLİS EREN ÜNİVERSİTESİ",
+      "il": "Bitlis",
+      "ilKodu": "13",
+      "tur": "Devlet",
+      "yokKodu": "1021"
+    },
+    {
+      "id": "bogazİcİ-unİversİtesİ",
+      "ad": "BOĞAZİÇİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1022"
+    },
+    {
+      "id": "bolu-abant-İzzet-baysal-unİversİtesİ",
+      "ad": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
+      "il": "Bolu",
+      "ilKodu": "14",
+      "tur": "Devlet",
+      "yokKodu": "1001"
+    },
+    {
+      "id": "burdur-mehmet-akİf-ersoy-unİversİtesİ",
+      "ad": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ",
+      "il": "Burdur",
+      "ilKodu": "15",
+      "tur": "Devlet",
+      "yokKodu": "1073"
+    },
+    {
+      "id": "bursa-teknİk-unİversİtesİ",
+      "ad": "BURSA TEKNİK ÜNİVERSİTESİ",
+      "il": "Bursa",
+      "ilKodu": "16",
+      "tur": "Devlet",
+      "yokKodu": "1024"
+    },
+    {
+      "id": "bursa-uludag-unİversİtesİ",
+      "ad": "BURSA ULUDAĞ ÜNİVERSİTESİ",
+      "il": "Bursa",
+      "ilKodu": "16",
+      "tur": "Devlet",
+      "yokKodu": "1097"
+    },
+    {
+      "id": "cag-unİversİtesİ",
+      "ad": "ÇAĞ ÜNİVERSİTESİ",
+      "il": "Mersin",
+      "ilKodu": "33",
+      "tur": "Vakıf",
+      "yokKodu": "2010"
+    },
+    {
+      "id": "canakkale-onsekİz-mart-unİversİtesİ",
+      "ad": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
+      "il": "Çanakkale",
+      "ilKodu": "17",
+      "tur": "Devlet",
+      "yokKodu": "1027"
+    },
+    {
+      "id": "cankaya-unİversİtesİ",
+      "ad": "ÇANKAYA ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2011"
+    },
+    {
+      "id": "cankiri-karatekİn-unİversİtesİ",
+      "ad": "ÇANKIRI KARATEKİN ÜNİVERSİTESİ",
+      "il": "Çankırı",
+      "ilKodu": "18",
+      "tur": "Devlet",
+      "yokKodu": "1028"
+    },
+    {
+      "id": "cukurova-unİversİtesİ",
+      "ad": "ÇUKUROVA ÜNİVERSİTESİ",
+      "il": "Adana",
+      "ilKodu": "01",
+      "tur": "Devlet",
+      "yokKodu": "1029"
+    },
+    {
+      "id": "demİroglu-bİlİm-unİversİtesİ",
+      "ad": "DEMİROĞLU BİLİM ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2026"
+    },
+    {
+      "id": "dİcle-unİversİtesİ",
+      "ad": "DİCLE ÜNİVERSİTESİ",
+      "il": "Diyarbakır",
+      "ilKodu": "21",
+      "tur": "Devlet",
+      "yokKodu": "1030"
+    },
+    {
+      "id": "dogus-unİversİtesİ",
+      "ad": "DOĞUŞ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2012"
+    },
+    {
+      "id": "dokuz-eylul-unİversİtesİ",
+      "ad": "DOKUZ EYLÜL ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1031"
+    },
+    {
+      "id": "duzce-unİversİtesİ",
+      "ad": "DÜZCE ÜNİVERSİTESİ",
+      "il": "Düzce",
+      "ilKodu": "81",
+      "tur": "Devlet",
+      "yokKodu": "1033"
+    },
+    {
+      "id": "ege-unİversİtesİ",
+      "ad": "EGE ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1034"
+    },
+    {
+      "id": "ercİyes-unİversİtesİ",
+      "ad": "ERCİYES ÜNİVERSİTESİ",
+      "il": "Kayseri",
+      "ilKodu": "38",
+      "tur": "Devlet",
+      "yokKodu": "1035"
+    },
+    {
+      "id": "erzİncan-bİnalİ-yildirim-unİversİtesİ",
+      "ad": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
+      "il": "Erzincan",
+      "ilKodu": "24",
+      "tur": "Devlet",
+      "yokKodu": "1036"
+    },
+    {
+      "id": "erzurum-teknİk-unİversİtesİ",
+      "ad": "ERZURUM TEKNİK ÜNİVERSİTESİ",
+      "il": "Erzurum",
+      "ilKodu": "25",
+      "tur": "Devlet",
+      "yokKodu": "1037"
+    },
+    {
+      "id": "eskİsehİr-osmangazİ-unİversİtesİ",
+      "ad": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ",
+      "il": "Eskişehir",
+      "ilKodu": "26",
+      "tur": "Devlet",
+      "yokKodu": "1038"
+    },
+    {
+      "id": "eskİsehİr-teknİk-unİversİtesİ",
+      "ad": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+      "il": "Eskişehir",
+      "ilKodu": "26",
+      "tur": "Devlet",
+      "yokKodu": "1124"
+    },
+    {
+      "id": "fatİh-sultan-mehmet-vakif-unİversİtesİ",
+      "ad": "FATİH SULTAN MEHMET VAKIF ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2014"
+    },
+    {
+      "id": "fenerbahce-unİversİtesİ",
+      "ad": "FENERBAHÇE ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2090"
+    },
+    {
+      "id": "firat-unİversİtesİ",
+      "ad": "FIRAT ÜNİVERSİTESİ",
+      "il": "Elazığ",
+      "ilKodu": "23",
+      "tur": "Devlet",
+      "yokKodu": "1039"
+    },
+    {
+      "id": "galatasaray-unİversİtesİ",
+      "ad": "GALATASARAY ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1040"
+    },
+    {
+      "id": "gazİantep-İslam-bİlİm-ve-teknolojİ-unİversİtesİ",
+      "ad": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "Gaziantep",
+      "ilKodu": "27",
+      "tur": "Devlet",
+      "yokKodu": "1112"
+    },
+    {
+      "id": "gazİantep-unİversİtesİ",
+      "ad": "GAZİANTEP ÜNİVERSİTESİ",
+      "il": "Gaziantep",
+      "ilKodu": "27",
+      "tur": "Devlet",
+      "yokKodu": "1042"
+    },
+    {
+      "id": "gazİ-unİversİtesİ",
+      "ad": "GAZİ ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1041"
+    },
+    {
+      "id": "gebze-teknİk-unİversİtesİ",
+      "ad": "GEBZE TEKNİK ÜNİVERSİTESİ",
+      "il": "Kocaeli",
+      "ilKodu": "41",
+      "tur": "Devlet",
+      "yokKodu": "1044"
+    },
+    {
+      "id": "gİresun-unİversİtesİ",
+      "ad": "GİRESUN ÜNİVERSİTESİ",
+      "il": "Giresun",
+      "ilKodu": "28",
+      "tur": "Devlet",
+      "yokKodu": "1045"
+    },
+    {
+      "id": "gumushane-unİversİtesİ",
+      "ad": "GÜMÜŞHANE ÜNİVERSİTESİ",
+      "il": "Gümüşhane",
+      "ilKodu": "29",
+      "tur": "Devlet",
+      "yokKodu": "1047"
+    },
+    {
+      "id": "hacettepe-unİversİtesİ",
+      "ad": "HACETTEPE ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1048"
+    },
+    {
+      "id": "hakkarİ-unİversİtesİ",
+      "ad": "HAKKARİ ÜNİVERSİTESİ",
+      "il": "Hakkari",
+      "ilKodu": "30",
+      "tur": "Devlet",
+      "yokKodu": "1049"
+    },
+    {
+      "id": "halİc-unİversİtesİ",
+      "ad": "HALİÇ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2019"
+    },
+    {
+      "id": "harran-unİversİtesİ",
+      "ad": "HARRAN ÜNİVERSİTESİ",
+      "il": "Şanlıurfa",
+      "ilKodu": "63",
+      "tur": "Devlet",
+      "yokKodu": "1050"
+    },
+    {
+      "id": "hasan-kalyoncu-unİversİtesİ",
+      "ad": "HASAN KALYONCU ÜNİVERSİTESİ",
+      "il": "Gaziantep",
+      "ilKodu": "27",
+      "tur": "Vakıf",
+      "yokKodu": "2016"
+    },
+    {
+      "id": "hatay-mustafa-kemal-unİversİtesİ",
+      "ad": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
+      "il": "Hatay",
+      "ilKodu": "31",
+      "tur": "Devlet",
+      "yokKodu": "1077"
+    },
+    {
+      "id": "hİtİt-unİversİtesİ",
+      "ad": "HİTİT ÜNİVERSİTESİ",
+      "il": "Çorum",
+      "ilKodu": "19",
+      "tur": "Devlet",
+      "yokKodu": "1051"
+    },
+    {
+      "id": "İbn-haldun-unİversİtesİ",
+      "ad": "İBN HALDUN ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2086"
+    },
+    {
+      "id": "igdir-unİversİtesİ",
+      "ad": "IĞDIR ÜNİVERSİTESİ",
+      "il": "Iğdır",
+      "ilKodu": "76",
+      "tur": "Devlet",
+      "yokKodu": "1052"
+    },
+    {
+      "id": "İhsan-dogramaci-bİlkent-unİversİtesİ",
+      "ad": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2021"
+    },
+    {
+      "id": "İnonu-unİversİtesİ",
+      "ad": "İNÖNÜ ÜNİVERSİTESİ",
+      "il": "Malatya",
+      "ilKodu": "44",
+      "tur": "Devlet",
+      "yokKodu": "1053"
+    },
+    {
+      "id": "isik-unİversİtesİ",
+      "ad": "IŞIK ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2020"
+    },
+    {
+      "id": "İskenderun-teknİk-unİversİtesİ",
+      "ad": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
+      "il": "Hatay",
+      "ilKodu": "31",
+      "tur": "Devlet",
+      "yokKodu": "1107"
+    },
+    {
+      "id": "isparta-uygulamali-bİlİmler-unİversİtesİ",
+      "ad": "ISPARTA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+      "il": "Isparta",
+      "ilKodu": "32",
+      "tur": "Devlet",
+      "yokKodu": "1125"
+    },
+    {
+      "id": "İstanbul-29-mayis-unİversİtesİ",
+      "ad": "İSTANBUL 29 MAYIS ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2022"
+    },
+    {
+      "id": "İstanbul-arel-unİversİtesİ",
+      "ad": "İSTANBUL AREL ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2023"
+    },
+    {
+      "id": "İstanbul-atlas-unİversİtesİ",
+      "ad": "İSTANBUL ATLAS ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2093"
+    },
+    {
+      "id": "İstanbul-aydin-unİversİtesİ",
+      "ad": "İSTANBUL AYDIN ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2024"
+    },
+    {
+      "id": "İstanbul-beykent-unİversİtesİ",
+      "ad": "İSTANBUL BEYKENT ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2103"
+    },
+    {
+      "id": "İstanbul-bİlgİ-unİversİtesİ",
+      "ad": "İSTANBUL BİLGİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2025"
+    },
+    {
+      "id": "İstanbul-esenyurt-unİversİtesİ",
+      "ad": "İSTANBUL ESENYURT ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2075"
+    },
+    {
+      "id": "İstanbul-galata-unİversİtesİ",
+      "ad": "İSTANBUL GALATA ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2098"
+    },
+    {
+      "id": "İstanbul-gedİk-unİversİtesİ",
+      "ad": "İSTANBUL GEDİK ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2017"
+    },
+    {
+      "id": "İstanbul-gelİsİm-unİversİtesİ",
+      "ad": "İSTANBUL GELİŞİM ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2027"
+    },
+    {
+      "id": "İstanbul-kent-unİversİtesİ",
+      "ad": "İSTANBUL KENT ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2087"
+    },
+    {
+      "id": "İstanbul-kultur-unİversİtesİ",
+      "ad": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2030"
+    },
+    {
+      "id": "İstanbul-medenİyet-unİversİtesİ",
+      "ad": "İSTANBUL MEDENİYET ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1054"
+    },
+    {
+      "id": "İstanbul-medİpol-unİversİtesİ",
+      "ad": "İSTANBUL MEDİPOL ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2031"
+    },
+    {
+      "id": "İstanbul-nİsantasi-unİversİtesİ",
+      "ad": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2104"
+    },
+    {
+      "id": "İstanbul-okan-unİversİtesİ",
+      "ad": "İSTANBUL OKAN ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2047"
+    },
+    {
+      "id": "İstanbul-rumelİ-unİversİtesİ",
+      "ad": "İSTANBUL RUMELİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2081"
+    },
+    {
+      "id": "İstanbul-sabahattİn-zaİm-unİversİtesİ",
+      "ad": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2032"
+    },
+    {
+      "id": "İstanbul-saglik-ve-sosyal-bİlİmler-meslek-yuksekokulu",
+      "ad": "İSTANBUL SAĞLIK VE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2099"
+    },
+    {
+      "id": "İstanbul-saglik-ve-teknolojİ-unİversİtesİ",
+      "ad": "İSTANBUL SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2094"
+    },
+    {
+      "id": "İstanbul-sİslİ-meslek-yuksekokulu",
+      "ad": "İSTANBUL ŞİŞLİ MESLEK YÜKSEKOKULU",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2068"
+    },
+    {
+      "id": "İstanbul-teknİk-unİversİtesİ",
+      "ad": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1055"
+    },
+    {
+      "id": "İstanbul-tİcaret-unİversİtesİ",
+      "ad": "İSTANBUL TİCARET ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2034"
+    },
+    {
+      "id": "İstanbul-topkapi-unİversİtesİ",
+      "ad": "İSTANBUL TOPKAPI ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2050"
+    },
+    {
+      "id": "İstanbul-unİversİtesİ",
+      "ad": "İSTANBUL ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1056"
+    },
+    {
+      "id": "İstanbul-unİversİtesİ-cerrahpasa",
+      "ad": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1116"
+    },
+    {
+      "id": "İstanbul-yenİ-yuzyil-unİversİtesİ",
+      "ad": "İSTANBUL YENİ YÜZYIL ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2062"
+    },
+    {
+      "id": "İstİnye-unİversİtesİ",
+      "ad": "İSTİNYE ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2084"
+    },
+    {
+      "id": "İzmİr-bakircay-unİversİtesİ",
+      "ad": "İZMİR BAKIRÇAY ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1129"
+    },
+    {
+      "id": "İzmİr-demokrasİ-unİversİtesİ",
+      "ad": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1111"
+    },
+    {
+      "id": "İzmİr-ekonomİ-unİversİtesİ",
+      "ad": "İZMİR EKONOMİ ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Vakıf",
+      "yokKodu": "2035"
+    },
+    {
+      "id": "İzmİr-katİp-celebİ-unİversİtesİ",
+      "ad": "İZMİR KATİP ÇELEBİ ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1057"
+    },
+    {
+      "id": "İzmİr-kavram-meslek-yuksekokulu",
+      "ad": "İZMİR KONAK MESLEK YÜKSEKOKULU",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Vakıf",
+      "yokKodu": "2089"
+    },
+    {
+      "id": "İzmİr-tinaztepe-unİversİtesİ",
+      "ad": "İZMİR TINAZTEPE ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Vakıf",
+      "yokKodu": "2096"
+    },
+    {
+      "id": "İzmİr-yuksek-teknolojİ-enstİtusu",
+      "ad": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Devlet",
+      "yokKodu": "1058"
+    },
+    {
+      "id": "kadİr-has-unİversİtesİ",
+      "ad": "KADİR HAS ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2037"
+    },
+    {
+      "id": "kafkas-unİversİtesİ",
+      "ad": "KAFKAS ÜNİVERSİTESİ",
+      "il": "Kars",
+      "ilKodu": "36",
+      "tur": "Devlet",
+      "yokKodu": "1059"
+    },
+    {
+      "id": "kahramanmaras-İstİklal-unİversİtesİ",
+      "ad": "KAHRAMANMARAŞ İSTİKLAL ÜNİVERSİTESİ",
+      "il": "Kahramanmaraş",
+      "ilKodu": "46",
+      "tur": "Devlet",
+      "yokKodu": "1122"
+    },
+    {
+      "id": "kahramanmaras-sutcu-İmam-unİversİtesİ",
+      "ad": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ",
+      "il": "Kahramanmaraş",
+      "ilKodu": "46",
+      "tur": "Devlet",
+      "yokKodu": "1060"
+    },
+    {
+      "id": "kapadokya-unİversİtesİ",
+      "ad": "KAPADOKYA ÜNİVERSİTESİ",
+      "il": "Nevşehir",
+      "ilKodu": "50",
+      "tur": "Vakıf",
+      "yokKodu": "2038"
+    },
+    {
+      "id": "karabuk-unİversİtesİ",
+      "ad": "KARABÜK ÜNİVERSİTESİ",
+      "il": "Karabük",
+      "ilKodu": "78",
+      "tur": "Devlet",
+      "yokKodu": "1061"
+    },
+    {
+      "id": "karadenİz-teknİk-unİversİtesİ",
+      "ad": "KARADENİZ TEKNİK ÜNİVERSİTESİ",
+      "il": "Trabzon",
+      "ilKodu": "61",
+      "tur": "Devlet",
+      "yokKodu": "1062"
+    },
+    {
+      "id": "karamanoglu-mehmetbey-unİversİtesİ",
+      "ad": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ",
+      "il": "Karaman",
+      "ilKodu": "70",
+      "tur": "Devlet",
+      "yokKodu": "1063"
+    },
+    {
+      "id": "kastamonu-unİversİtesİ",
+      "ad": "KASTAMONU ÜNİVERSİTESİ",
+      "il": "Kastamonu",
+      "ilKodu": "37",
+      "tur": "Devlet",
+      "yokKodu": "1064"
+    },
+    {
+      "id": "kayserİ-unİversİtesİ",
+      "ad": "KAYSERİ ÜNİVERSİTESİ",
+      "il": "Kayseri",
+      "ilKodu": "38",
+      "tur": "Devlet",
+      "yokKodu": "1123"
+    },
+    {
+      "id": "kİlİs-7-aralik-unİversİtesİ",
+      "ad": "KİLİS 7 ARALIK ÜNİVERSİTESİ",
+      "il": "Kilis",
+      "ilKodu": "79",
+      "tur": "Devlet",
+      "yokKodu": "1068"
+    },
+    {
+      "id": "kirikkale-unİversİtesİ",
+      "ad": "KIRIKKALE ÜNİVERSİTESİ",
+      "il": "Kırıkkale",
+      "ilKodu": "71",
+      "tur": "Devlet",
+      "yokKodu": "1066"
+    },
+    {
+      "id": "kirklarelİ-unİversİtesİ",
+      "ad": "KIRKLARELİ ÜNİVERSİTESİ",
+      "il": "Kırklareli",
+      "ilKodu": "39",
+      "tur": "Devlet",
+      "yokKodu": "1067"
+    },
+    {
+      "id": "kirsehİr-ahİ-evran-unİversİtesİ",
+      "ad": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "il": "Kırşehir",
+      "ilKodu": "40",
+      "tur": "Devlet",
+      "yokKodu": "1006"
+    },
+    {
+      "id": "kocaelİ-saglik-ve-teknolojİ-unİversİtesİ",
+      "ad": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "Kocaeli",
+      "ilKodu": "41",
+      "tur": "Vakıf",
+      "yokKodu": "2097"
+    },
+    {
+      "id": "kocaelİ-unİversİtesİ",
+      "ad": "KOCAELİ ÜNİVERSİTESİ",
+      "il": "Kocaeli",
+      "ilKodu": "41",
+      "tur": "Devlet",
+      "yokKodu": "1069"
+    },
+    {
+      "id": "koc-unİversİtesİ",
+      "ad": "KOÇ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2039"
+    },
+    {
+      "id": "konya-gida-ve-tarim-unİversİtesİ",
+      "ad": "KONYA GIDA VE TARIM ÜNİVERSİTESİ",
+      "il": "Konya",
+      "ilKodu": "42",
+      "tur": "Vakıf",
+      "yokKodu": "2083"
+    },
+    {
+      "id": "konya-teknİk-unİversİtesİ",
+      "ad": "KONYA TEKNİK ÜNİVERSİTESİ",
+      "il": "Konya",
+      "ilKodu": "42",
+      "tur": "Devlet",
+      "yokKodu": "1113"
+    },
+    {
+      "id": "kto-karatay-unİversİtesİ",
+      "ad": "KTO KARATAY ÜNİVERSİTESİ",
+      "il": "Konya",
+      "ilKodu": "42",
+      "tur": "Vakıf",
+      "yokKodu": "2040"
+    },
+    {
+      "id": "kutahya-dumlupinar-unİversİtesİ",
+      "ad": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ",
+      "il": "Kütahya",
+      "ilKodu": "43",
+      "tur": "Devlet",
+      "yokKodu": "1032"
+    },
+    {
+      "id": "kutahya-saglik-bİlİmlerİ-unİversİtesİ",
+      "ad": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "il": "Kütahya",
+      "ilKodu": "43",
+      "tur": "Devlet",
+      "yokKodu": "1114"
+    },
+    {
+      "id": "lokman-hekİm-unİversİtesİ",
+      "ad": "LOKMAN HEKİM ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2088"
+    },
+    {
+      "id": "malatya-turgut-ozal-unİversİtesİ",
+      "ad": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ",
+      "il": "Malatya",
+      "ilKodu": "44",
+      "tur": "Devlet",
+      "yokKodu": "1115"
+    },
+    {
+      "id": "maltepe-unİversİtesİ",
+      "ad": "MALTEPE ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2041"
+    },
+    {
+      "id": "manİsa-cel-l-bayar-unİversİtesİ",
+      "ad": "MANİSA CELÂL BAYAR ÜNİVERSİTESİ",
+      "il": "Manisa",
+      "ilKodu": "45",
+      "tur": "Devlet",
+      "yokKodu": "1025"
+    },
+    {
+      "id": "mardİn-artuklu-unİversİtesİ",
+      "ad": "MARDİN ARTUKLU ÜNİVERSİTESİ",
+      "il": "Mardin",
+      "ilKodu": "47",
+      "tur": "Devlet",
+      "yokKodu": "1071"
+    },
+    {
+      "id": "marmara-unİversİtesİ",
+      "ad": "MARMARA ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1072"
+    },
+    {
+      "id": "mef-unİversİtesİ",
+      "ad": "MEF ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2072"
+    },
+    {
+      "id": "mersİn-unİversİtesİ",
+      "ad": "MERSİN ÜNİVERSİTESİ",
+      "il": "Mersin",
+      "ilKodu": "33",
+      "tur": "Devlet",
+      "yokKodu": "1074"
+    },
+    {
+      "id": "mİmar-sİnan-guzel-sanatlar-unİversİtesİ",
+      "ad": "MİMAR SİNAN GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1075"
+    },
+    {
+      "id": "mudanya-unİversİtesİ",
+      "ad": "MUDANYA ÜNİVERSİTESİ",
+      "il": "Bursa",
+      "ilKodu": "16",
+      "tur": "Vakıf",
+      "yokKodu": "2100"
+    },
+    {
+      "id": "mugla-sitki-kocman-unİversİtesİ",
+      "ad": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ",
+      "il": "Muğla",
+      "ilKodu": "48",
+      "tur": "Devlet",
+      "yokKodu": "1076"
+    },
+    {
+      "id": "munzur-unİversİtesİ",
+      "ad": "MUNZUR ÜNİVERSİTESİ",
+      "il": "Tunceli",
+      "ilKodu": "62",
+      "tur": "Devlet",
+      "yokKodu": "1095"
+    },
+    {
+      "id": "mus-alparslan-unİversİtesİ",
+      "ad": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
+      "il": "Muş",
+      "ilKodu": "49",
+      "tur": "Devlet",
+      "yokKodu": "1078"
+    },
+    {
+      "id": "necmettİn-erbakan-unİversİtesİ",
+      "ad": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+      "il": "Konya",
+      "ilKodu": "42",
+      "tur": "Devlet",
+      "yokKodu": "1070"
+    },
+    {
+      "id": "nevsehİr-haci-bektas-velİ-unİversİtesİ",
+      "ad": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ",
+      "il": "Nevşehir",
+      "ilKodu": "50",
+      "tur": "Devlet",
+      "yokKodu": "1080"
+    },
+    {
+      "id": "nİgde-omer-halİsdemİr-unİversİtesİ",
+      "ad": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ",
+      "il": "Niğde",
+      "ilKodu": "51",
+      "tur": "Devlet",
+      "yokKodu": "1081"
+    },
+    {
+      "id": "nuh-nacİ-yazgan-unİversİtesİ",
+      "ad": "NUH NACİ YAZGAN ÜNİVERSİTESİ",
+      "il": "Kayseri",
+      "ilKodu": "38",
+      "tur": "Vakıf",
+      "yokKodu": "2046"
+    },
+    {
+      "id": "ondokuz-mayis-unİversİtesİ",
+      "ad": "ONDOKUZ MAYIS ÜNİVERSİTESİ",
+      "il": "Samsun",
+      "ilKodu": "55",
+      "tur": "Devlet",
+      "yokKodu": "1082"
+    },
+    {
+      "id": "ordu-unİversİtesİ",
+      "ad": "ORDU ÜNİVERSİTESİ",
+      "il": "Ordu",
+      "ilKodu": "52",
+      "tur": "Devlet",
+      "yokKodu": "1083"
+    },
+    {
+      "id": "orta-dogu-teknİk-unİversİtesİ",
+      "ad": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Devlet",
+      "yokKodu": "1084"
+    },
+    {
+      "id": "osmanİye-korkut-ata-unİversİtesİ",
+      "ad": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ",
+      "il": "Osmaniye",
+      "ilKodu": "80",
+      "tur": "Devlet",
+      "yokKodu": "1085"
+    },
+    {
+      "id": "ostİm-teknİk-unİversİtesİ",
+      "ad": "OSTİM TEKNİK ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2091"
+    },
+    {
+      "id": "ozyegİn-unİversİtesİ",
+      "ad": "ÖZYEĞİN ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2048"
+    },
+    {
+      "id": "pamukkale-unİversİtesİ",
+      "ad": "PAMUKKALE ÜNİVERSİTESİ",
+      "il": "Denizli",
+      "ilKodu": "20",
+      "tur": "Devlet",
+      "yokKodu": "1086"
+    },
+    {
+      "id": "pİrİ-reİs-unİversİtesİ",
+      "ad": "PİRİ REİS ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2049"
+    },
+    {
+      "id": "recep-tayyİp-erdogan-unİversİtesİ",
+      "ad": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+      "il": "Rize",
+      "ilKodu": "53",
+      "tur": "Devlet",
+      "yokKodu": "1087"
+    },
+    {
+      "id": "sabanci-unİversİtesİ",
+      "ad": "SABANCI ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2051"
+    },
+    {
+      "id": "saglik-bİlİmlerİ-unİversİtesİ",
+      "ad": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1110"
+    },
+    {
+      "id": "sakarya-unİversİtesİ",
+      "ad": "SAKARYA ÜNİVERSİTESİ",
+      "il": "Sakarya",
+      "ilKodu": "54",
+      "tur": "Devlet",
+      "yokKodu": "1088"
+    },
+    {
+      "id": "sakarya-uygulamali-bİlİmler-unİversİtesİ",
+      "ad": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ",
+      "il": "Sakarya",
+      "ilKodu": "54",
+      "tur": "Devlet",
+      "yokKodu": "1118"
+    },
+    {
+      "id": "samsun-unİversİtesİ",
+      "ad": "SAMSUN ÜNİVERSİTESİ",
+      "il": "Samsun",
+      "ilKodu": "55",
+      "tur": "Devlet",
+      "yokKodu": "1127"
+    },
+    {
+      "id": "sanko-unİversİtesİ",
+      "ad": "SANKO ÜNİVERSİTESİ",
+      "il": "Gaziantep",
+      "ilKodu": "27",
+      "tur": "Vakıf",
+      "yokKodu": "2077"
+    },
+    {
+      "id": "selcuk-unİversİtesİ",
+      "ad": "SELÇUK ÜNİVERSİTESİ",
+      "il": "Konya",
+      "ilKodu": "42",
+      "tur": "Devlet",
+      "yokKodu": "1089"
+    },
+    {
+      "id": "sİİrt-unİversİtesİ",
+      "ad": "SİİRT ÜNİVERSİTESİ",
+      "il": "Siirt",
+      "ilKodu": "56",
+      "tur": "Devlet",
+      "yokKodu": "1090"
+    },
+    {
+      "id": "sİnop-unİversİtesİ",
+      "ad": "SİNOP ÜNİVERSİTESİ",
+      "il": "Sinop",
+      "ilKodu": "57",
+      "tur": "Devlet",
+      "yokKodu": "1091"
+    },
+    {
+      "id": "sirnak-unİversİtesİ",
+      "ad": "ŞIRNAK ÜNİVERSİTESİ",
+      "il": "Şırnak",
+      "ilKodu": "73",
+      "tur": "Devlet",
+      "yokKodu": "1093"
+    },
+    {
+      "id": "sİvas-bİlİm-ve-teknolojİ-unİversİtesİ",
+      "ad": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "Sivas",
+      "ilKodu": "58",
+      "tur": "Devlet",
+      "yokKodu": "1119"
+    },
+    {
+      "id": "sİvas-cumhurİyet-unİversİtesİ",
+      "ad": "SİVAS CUMHURİYET ÜNİVERSİTESİ",
+      "il": "Sivas",
+      "ilKodu": "58",
+      "tur": "Devlet",
+      "yokKodu": "1026"
+    },
+    {
+      "id": "suleyman-demİrel-unİversİtesİ",
+      "ad": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
+      "il": "Isparta",
+      "ilKodu": "32",
+      "tur": "Devlet",
+      "yokKodu": "1092"
+    },
+    {
+      "id": "tarsus-unİversİtesİ",
+      "ad": "TARSUS ÜNİVERSİTESİ",
+      "il": "Mersin",
+      "ilKodu": "33",
+      "tur": "Devlet",
+      "yokKodu": "1120"
+    },
+    {
+      "id": "ted-unİversİtesİ",
+      "ad": "TED ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2067"
+    },
+    {
+      "id": "tekİrdag-namik-kemal-unİversİtesİ",
+      "ad": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
+      "il": "Tekirdağ",
+      "ilKodu": "59",
+      "tur": "Devlet",
+      "yokKodu": "1079"
+    },
+    {
+      "id": "tobb-ekonomİ-ve-teknolojİ-unİversİtesİ",
+      "ad": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2054"
+    },
+    {
+      "id": "tokat-gazİosmanpasa-unİversİtesİ",
+      "ad": "TOKAT GAZİOSMANPAŞA ÜNİVERSİTESİ",
+      "il": "Tokat",
+      "ilKodu": "60",
+      "tur": "Devlet",
+      "yokKodu": "1043"
+    },
+    {
+      "id": "toros-unİversİtesİ",
+      "ad": "TOROS ÜNİVERSİTESİ",
+      "il": "Mersin",
+      "ilKodu": "33",
+      "tur": "Vakıf",
+      "yokKodu": "2055"
+    },
+    {
+      "id": "trabzon-unİversİtesİ",
+      "ad": "TRABZON ÜNİVERSİTESİ",
+      "il": "Trabzon",
+      "ilKodu": "61",
+      "tur": "Devlet",
+      "yokKodu": "1121"
+    },
+    {
+      "id": "trakya-unİversİtesİ",
+      "ad": "TRAKYA ÜNİVERSİTESİ",
+      "il": "Edirne",
+      "ilKodu": "22",
+      "tur": "Devlet",
+      "yokKodu": "1094"
+    },
+    {
+      "id": "turk-alman-unİversİtesİ",
+      "ad": "TÜRK-ALMAN ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1096"
+    },
+    {
+      "id": "turk-hava-kurumu-unİversİtesİ",
+      "ad": "TÜRK HAVA KURUMU ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2057"
+    },
+    {
+      "id": "ufuk-unİversİtesİ",
+      "ad": "UFUK ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2058"
+    },
+    {
+      "id": "usak-unİversİtesİ",
+      "ad": "UŞAK ÜNİVERSİTESİ",
+      "il": "Uşak",
+      "ilKodu": "64",
+      "tur": "Devlet",
+      "yokKodu": "1098"
+    },
+    {
+      "id": "uskudar-unİversİtesİ",
+      "ad": "ÜSKÜDAR ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2065"
+    },
+    {
+      "id": "van-yuzuncu-yil-unİversİtesİ",
+      "ad": "VAN YÜZÜNCÜ YIL ÜNİVERSİTESİ",
+      "il": "Van",
+      "ilKodu": "65",
+      "tur": "Devlet",
+      "yokKodu": "1102"
+    },
+    {
+      "id": "yalova-unİversİtesİ",
+      "ad": "YALOVA ÜNİVERSİTESİ",
+      "il": "Yalova",
+      "ilKodu": "77",
+      "tur": "Devlet",
+      "yokKodu": "1099"
+    },
+    {
+      "id": "yasar-unİversİtesİ",
+      "ad": "YAŞAR ÜNİVERSİTESİ",
+      "il": "İzmir",
+      "ilKodu": "35",
+      "tur": "Vakıf",
+      "yokKodu": "2060"
+    },
+    {
+      "id": "yedİtepe-unİversİtesİ",
+      "ad": "YEDİTEPE ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Vakıf",
+      "yokKodu": "2061"
+    },
+    {
+      "id": "yildiz-teknİk-unİversİtesİ",
+      "ad": "YILDIZ TEKNİK ÜNİVERSİTESİ",
+      "il": "İstanbul",
+      "ilKodu": "34",
+      "tur": "Devlet",
+      "yokKodu": "1101"
+    },
+    {
+      "id": "yozgat-bozok-unİversİtesİ",
+      "ad": "YOZGAT BOZOK ÜNİVERSİTESİ",
+      "il": "Yozgat",
+      "ilKodu": "66",
+      "tur": "Devlet",
+      "yokKodu": "1023"
+    },
+    {
+      "id": "yuksek-İhtİsas-unİversİtesİ",
+      "ad": "YÜKSEK İHTİSAS ÜNİVERSİTESİ",
+      "il": "Ankara",
+      "ilKodu": "06",
+      "tur": "Vakıf",
+      "yokKodu": "2079"
+    },
+    {
+      "id": "zonguldak-bulent-ecevİt-unİversİtesİ",
+      "ad": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
+      "il": "Zonguldak",
+      "ilKodu": "67",
+      "tur": "Devlet",
+      "yokKodu": "1103"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F7FC"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="24dp">
+
+        <!-- KAMPUSBUL MARKASI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📍"
+            android:textSize="44sp"
+            android:textColor="#6F45E9"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KampüsBul"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#6F45E9"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- EKRAN BASLIGI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Benim İlanlarım"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#1F2350"
+            android:gravity="center"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="İlanlarını yönet ve teslim geçmişini incele."
+            android:textSize="14sp"
+            android:textColor="#6E7191"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- BILGILENDIRME ALANI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F0EBFF"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋 İlan Yönetimi"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#6F45E9"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aktif ilanlarını görüntüleyebilir, detaylarını inceleyebilir veya silebilirsin."
+                android:textSize="13sp"
+                android:textColor="#1F2350"
+                android:lineSpacingExtra="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ QR ile tamamlanan teslimatlar geçmişinde saklanır."
+                android:textSize="13sp"
+                android:textColor="#16803C"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+        <!--
+            AKTIF ILANLAR VE TESLIM GECMISI
+            JAVA TARAFINDAN OTOMATIK OLUSTURULUR.
+            BU ID DEGISTIRILMEMELIDIR.
+        -->
+
+        <LinearLayout
+            android:id="@+id/ilanlarContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- ALT AYIRICI -->
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E8E1F5"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- ALT MARKA ALANI -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KampüsBul"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#6F45E9"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tüm kampüsler, tek platform."
+            android:textSize="12sp"
+            android:textColor="#6E7191"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
