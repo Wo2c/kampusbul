@@ -41,6 +41,8 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
   </tr>
 </table>
 
+
+
 ## 🚀 Kurulum
 
 1. Projeyi GitHub üzerinden bilgisayarınıza indirin.
