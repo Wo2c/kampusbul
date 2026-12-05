@@ -54,10 +54,12 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
       <strong>💬 Mesajlaşma</strong><br>
       <img src="screenshots/mesajlasma.png" width="230">
     </td>
-    <td></td>
+    <td align="center">
+      <strong>👤 Profil</strong><br>
+      <img src="screenshots/profil.png" width="230">
+    </td>
   </tr>
 </table>
-
 ## 🚀 Kurulum
 
 1. Projeyi GitHub üzerinden bilgisayarınıza indirin.
