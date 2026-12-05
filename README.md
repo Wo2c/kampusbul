@@ -28,7 +28,9 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
 
 ## 📱 Ekran Görüntüleri
 
-Uygulamanın ekran görüntüleri bu bölüme eklenecektir.
+### 🏠 Ana Ekran
+
+![KampusBul Ana Ekran](screenshots/ana-ekran.png)
 
 ## 🚀 Kurulum
 
