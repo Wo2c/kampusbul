@@ -44,9 +44,12 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
       <strong>📋 İlanlar</strong><br>
       <img src="screenshots/ilanlar.png" width="230">
     </td>
+    <td align="center">
+      <strong>➕ İlan Oluşturma</strong><br>
+      <img src="screenshots/ilan-olustur.png" width="230">
+    </td>
   </tr>
 </table>
-
 
 
 ## 🚀 Kurulum
