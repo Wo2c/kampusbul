@@ -28,7 +28,7 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
 
 ## 📱 Ekran Görüntüleri
 
-### 🏠 Ana Ekran
+### 🏠 Giriş Ekranı
 
 ![KampusBul Ana Ekran](screenshots/ana-ekran.png)
 
