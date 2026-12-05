@@ -32,11 +32,17 @@ KampusBul, kampüs ortamında kayıp ve bulunan eşyaların daha kolay takip edi
   <tr>
     <td align="center">
       <strong>🔐 Giriş Ekranı</strong><br>
-      <img src="screenshots/giris.png" width="250">
+      <img src="screenshots/giris.png" width="230">
     </td>
     <td align="center">
       <strong>🏠 Ana Ekran</strong><br>
-      <img src="screenshots/ana-ekran.png" width="250">
+      <img src="screenshots/ana-ekran.png" width="230">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>📋 İlanlar</strong><br>
+      <img src="screenshots/ilanlar.png" width="230">
     </td>
   </tr>
 </table>
